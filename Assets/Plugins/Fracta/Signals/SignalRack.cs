@@ -3,9 +3,10 @@ using System.Collections.Generic;
 using Sirenix.OdinInspector;
 using UnityEngine;
 
+[CreateAssetMenu(fileName = "New Signal Rack", menuName = "Fracta/Signals/Signal Rack", order = -99)]
 public class SignalRack : ScriptableObject
 {
-    [ReadOnly] 
+    [ReadOnly, SerializeField] 
     private List<string> currentSignals = new List<string>();
     
     private Dictionary<int, ISignal> signals = new ();
