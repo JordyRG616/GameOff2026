@@ -1,16 +1,23 @@
+using System;
+using System.Collections.Generic;
 using UnityEngine;
 
-public class BoardManager : MonoBehaviour
+public class BoardManager : FractaManager
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    [SerializeField] private SignalRack inputSignalRack;
+    [SerializeField] private List<Lane> lanes;
+
+
+    private void Start()
     {
-        
+        var shiftSignal = inputSignalRack.GetSignal<int>("ShiftLane");
+        shiftSignal.Enlist(ShiftLane);
     }
 
-    // Update is called once per frame
-    void Update()
+    private void ShiftLane(int laneIndex)
     {
-        
+        Debug.Log($"Shifting lane {laneIndex}");
+        // var lane = lanes[laneIndex];
+        // lane.DoShift();
     }
 }
