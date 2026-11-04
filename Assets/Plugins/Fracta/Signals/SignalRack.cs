@@ -41,7 +41,7 @@ public class SignalRack : ScriptableObject
     public Signal<T> AddSignal<T>(string signalName)
     {
         Signal<T> signal;
-        if (currentSignals.Contains(signalName))
+        if (signals.ContainsKey(signalName.GetHashCode()))
         {
             var key = signalName.GetHashCode();
             var surrogate = signals[key];
@@ -57,7 +57,9 @@ public class SignalRack : ScriptableObject
             }
         }
         
-        currentSignals.Add(signalName);
+        if(!currentSignals.Contains(signalName))
+            currentSignals.Add(signalName);
+        
         signal = new Signal<T>();
         signals.Add(signalName.GetHashCode(), signal);
         

@@ -16,8 +16,7 @@ public class BoardManager : FractaManager
 
     private void ShiftLane(int laneIndex)
     {
-        Debug.Log($"Shifting lane {laneIndex}");
-        // var lane = lanes[laneIndex];
-        // lane.DoShift();
+        var lane = lanes[laneIndex];
+        lane.DoShift();
     }
 }

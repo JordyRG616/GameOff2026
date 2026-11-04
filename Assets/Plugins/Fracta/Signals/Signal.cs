@@ -7,7 +7,7 @@ public interface ISignal
 
 public class Signal : ISignal
 {
-    private Action callback;
+    private Action callback = () => { };
     
     public Type argumentType => typeof(void);
 

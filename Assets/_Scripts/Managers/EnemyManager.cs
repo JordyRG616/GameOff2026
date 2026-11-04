@@ -1,16 +1,34 @@
+using System;
+using System.Collections;
+using System.Collections.Generic;
 using UnityEngine;
 
 public class EnemyManager : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    [SerializeField] private float spawnTime = 10f;
+    [Space]
+    [SerializeField] private Enemy enemyPrefab;
+    [SerializeField] private List<float> laneHeights;
+
+
+    private void Start()
     {
-        
+        StartCoroutine(SpawnEnemies());
     }
 
-    // Update is called once per frame
-    void Update()
+    private IEnumerator SpawnEnemies()
     {
-        
+        while (true)
+        {
+            SpawnEnemy();
+            yield return new WaitForSeconds(spawnTime);
+        }
+    }
+
+    private void SpawnEnemy()
+    {
+        var pos = transform.position;
+        pos.y = laneHeights.GetRandom();
+        var enemy = Instantiate(enemyPrefab, pos, enemyPrefab.transform.rotation);
     }
 }
