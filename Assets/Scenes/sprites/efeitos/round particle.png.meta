@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 0d301dd98c7fbb942a31c1fbfffa03ce
+guid: 58fdbf9b5aad33e43adcbac2e0fceed5
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 2962633043296375890
-    second: T3_0
+      213: 1710405529832834394
+    second: round particle_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -46,7 +46,7 @@ TextureImporter:
   nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
-  spriteMode: 1
+  spriteMode: 2
   spriteExtrude: 1
   spriteMeshType: 1
   alignment: 0
@@ -100,13 +100,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: T3_0
+      name: round particle_0
       rect:
         serializedVersion: 2
-        x: 216
-        y: 81
-        width: 721
-        height: 885
+        x: 52
+        y: 54
+        width: 408
+        height: 406
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -115,8 +115,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 254d3816e036d1920800000000000000
-      internalID: 2962633043296375890
+      spriteID: a55cc8b64c49cb710800000000000000
+      internalID: 1710405529832834394
       vertices: []
       indices: 
       edges: []
@@ -125,7 +125,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 5e97eb03825dee720800000000000000
+    spriteID: 
     internalID: 0
     vertices: []
     indices: 
@@ -135,7 +135,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      T3_0: 2962633043296375890
+      round particle_0: 1710405529832834394
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

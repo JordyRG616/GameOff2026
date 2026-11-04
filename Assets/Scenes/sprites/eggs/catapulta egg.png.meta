@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: efa4632dcc57faa4885f26637e7ec943
+guid: 1c53c225163866e41851a7d06766825a
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 7610509378170937672
-    second: mapa pb_0
+      213: 7428276439623605226
+    second: catapulta egg_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -100,13 +100,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: mapa pb_0
+      name: catapulta egg_0
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 1920
-        height: 1024
+        x: 118
+        y: 108
+        width: 276
+        height: 282
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -115,8 +115,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 84168ad05f5fd9960800000000000000
-      internalID: 7610509378170937672
+      spriteID: aeb1b2da01a861760800000000000000
+      internalID: 7428276439623605226
       vertices: []
       indices: 
       edges: []
@@ -135,7 +135,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      mapa pb_0: 7610509378170937672
+      catapulta egg_0: 7428276439623605226
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
