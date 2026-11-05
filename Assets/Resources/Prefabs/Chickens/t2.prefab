@@ -106,7 +106,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Chicken
   particle: {fileID: 8392720919724970112}
-  cooldown: 7
+  parameters:
+    maxHealth: 120
+    damage: 15
+    cooldown: 8
 --- !u!1 &3080354470411140501
 GameObject:
   m_ObjectHideFlags: 0
@@ -5012,6 +5015,7 @@ GameObject:
   - component: {fileID: 4972603120126090478}
   - component: {fileID: 8392720919724970112}
   - component: {fileID: 7711588506653281089}
+  - component: {fileID: 4063794574636749218}
   m_Layer: 0
   m_Name: bullet effect
   m_TagString: Untagged
@@ -9896,3 +9900,16 @@ ParticleSystemRenderer:
   m_MeshWeighting1: 1
   m_MeshWeighting2: 1
   m_MeshWeighting3: 1
+--- !u!114 &4063794574636749218
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8755755658961313802}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 68ac837f291b1bc459f66c2ab9a9ac5b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ChickenWeapon
+  chicken: {fileID: 707499351841477317}

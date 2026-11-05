@@ -37620,6 +37620,38 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1450111927}
     m_Modifications:
+    - target: {fileID: 3353566909967851396, guid: 291f744f4a98b724c950ff04ee603c73, type: 3}
+      propertyPath: ShapeModule.arc.spread
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3353566909967851396, guid: 291f744f4a98b724c950ff04ee603c73, type: 3}
+      propertyPath: ShapeModule.m_Rotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3353566909967851396, guid: 291f744f4a98b724c950ff04ee603c73, type: 3}
+      propertyPath: ShapeModule.m_Rotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3353566909967851396, guid: 291f744f4a98b724c950ff04ee603c73, type: 3}
+      propertyPath: ShapeModule.m_Rotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3353566909967851396, guid: 291f744f4a98b724c950ff04ee603c73, type: 3}
+      propertyPath: ShapeModule.radius.value
+      value: 1.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 3353566909967851396, guid: 291f744f4a98b724c950ff04ee603c73, type: 3}
+      propertyPath: ShapeModule.radiusThickness
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3353566909967851396, guid: 291f744f4a98b724c950ff04ee603c73, type: 3}
+      propertyPath: InitialModule.startSpeed.scalar
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3353566909967851396, guid: 291f744f4a98b724c950ff04ee603c73, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[0].countCurve.scalar
+      value: 16
+      objectReference: {fileID: 0}
     - target: {fileID: 7197947149860998108, guid: 291f744f4a98b724c950ff04ee603c73, type: 3}
       propertyPath: m_Name
       value: t3

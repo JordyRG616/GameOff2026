@@ -4,12 +4,13 @@ using UnityEngine;
 public class Chicken : MonoBehaviour
 {
     [SerializeField] private ParticleSystem particle;
-    [SerializeField] private float cooldown;
+    [SerializeField] private ChickenParameters parameters;
     
     private float cooldownTimer;
-
     private bool _shooting = false;
 
+    public ChickenParameters Parameters => parameters;
+    
     public bool Shooting
     {
         get => _shooting;
@@ -27,7 +28,7 @@ public class Chicken : MonoBehaviour
         
         cooldownTimer += Time.deltaTime;
 
-        if (cooldownTimer >= cooldown)
+        if (cooldownTimer >= parameters.cooldown)
         {
             Fire();
             cooldownTimer = 0;
@@ -38,4 +39,12 @@ public class Chicken : MonoBehaviour
     {
         particle.Play();
     }
+}
+
+[Serializable]
+public class ChickenParameters
+{
+    public int maxHealth;
+    public float damage;
+    public float cooldown;
 }

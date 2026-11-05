@@ -9902,7 +9902,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Chicken
   particle: {fileID: 4074896023632024164}
-  cooldown: 5
+  parameters:
+    maxHealth: 0
+    damage: 0
+    cooldown: 5
 --- !u!1 &5712890056579108799
 GameObject:
   m_ObjectHideFlags: 0

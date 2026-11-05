@@ -10,7 +10,9 @@ public class EnemyManager : MonoBehaviour
     [SerializeField] private Enemy enemyPrefab;
     [SerializeField] private List<float> laneHeights;
 
-
+    private Queue<Enemy> inactiveEnemies = new();
+    
+    
     private void Start()
     {
         StartCoroutine(SpawnEnemies());
@@ -29,6 +31,26 @@ public class EnemyManager : MonoBehaviour
     {
         var pos = transform.position;
         pos.y = laneHeights.GetRandom();
-        var enemy = Instantiate(enemyPrefab, pos, enemyPrefab.transform.rotation);
+
+        Enemy enemy;
+        
+        if (inactiveEnemies.Count > 0)
+        {
+            enemy = inactiveEnemies.Dequeue();
+            enemy.transform.position = pos;
+            enemy.gameObject.SetActive(true);
+        }
+        else
+        {
+            enemy = Instantiate(enemyPrefab, pos, enemyPrefab.transform.rotation);
+            enemy.HealthModule.OnDeath.Enlist(ReturnEnemy);
+        }
+    }
+
+    private void ReturnEnemy(GameObject obj)
+    {
+        var enemy = obj.GetComponent<Enemy>();
+        inactiveEnemies.Enqueue(enemy);
+        obj.SetActive(false);
     }
 }
