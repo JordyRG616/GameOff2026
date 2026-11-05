@@ -29,6 +29,12 @@ public class HealthModule : MonoBehaviour
     {
         _health = maxHealth;
     }
+    
+    public void Initialize(int maxHealthOverride)
+    {
+        maxHealth = maxHealthOverride;
+        _health = maxHealth;
+    }
 
     public void ChangeMaxHealth(int flatAmount)
     {

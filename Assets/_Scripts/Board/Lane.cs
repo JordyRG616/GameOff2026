@@ -14,8 +14,8 @@ public class Lane : MonoBehaviour
 
     private void FinishShift()
     {
-        var frontChicken = frontSlot.GetChicken;
-        var backChicken = backSlot.GetChicken;
+        var frontChicken = frontSlot.Chicken;
+        var backChicken = backSlot.Chicken;
         
         frontSlot.ReceiveChicken(backChicken);
         backSlot.ReceiveChicken(frontChicken);
@@ -23,7 +23,7 @@ public class Lane : MonoBehaviour
 
     public void DoShift()
     {
-        if(!frontSlot.HasChicken || !backSlot.HasChicken)
+        if(!frontSlot.HasLivingChicken || !backSlot.HasLivingChicken)
             return;
         
         frontSlot.ShiftChicken();

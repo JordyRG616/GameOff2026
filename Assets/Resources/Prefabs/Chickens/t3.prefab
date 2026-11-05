@@ -9812,6 +9812,7 @@ GameObject:
   - component: {fileID: 8140713864983916649}
   - component: {fileID: 4478507991902714297}
   - component: {fileID: 6980204051566865168}
+  - component: {fileID: 142337961656003569}
   m_Layer: 0
   m_Name: t3
   m_TagString: Untagged
@@ -9906,11 +9907,25 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c14e7102a5e896e40b060fcecb0b7c99, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Chicken
-  particle: {fileID: 2131645907504443871}
   parameters:
-    maxHealth: 0
+    maxHealth: 60
     damage: 20
     cooldown: 5
+  particle: {fileID: 2131645907504443871}
+  healthModule: {fileID: 142337961656003569}
+--- !u!114 &142337961656003569
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7197947149860998108}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3c31d0913b6c073449283314a9f3db32, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HealthModule
+  maxHealth: 0
 --- !u!1 &7383088617251238894
 GameObject:
   m_ObjectHideFlags: 0

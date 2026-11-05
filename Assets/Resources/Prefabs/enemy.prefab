@@ -5003,7 +5003,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Enemy
   healthModule: {fileID: -3943744999807852991}
+  damageFeedback: {fileID: 4851699020733345099}
   speed: 1
+  damage: 5
+  hitCooldown: 2
 --- !u!70 &679901539404537781
 CapsuleCollider2D:
   m_ObjectHideFlags: 0
@@ -10011,7 +10014,6 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 7329285242492104263}
-  - {fileID: 263657272600683297}
   m_Father: {fileID: 5379514945455580228}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &8756786656273577048
@@ -10044,7 +10046,8 @@ Transform:
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
-  m_Children: []
+  m_Children:
+  - {fileID: 263657272600683297}
   m_Father: {fileID: 814414154194139659}
   m_LocalEulerAnglesHint: {x: -90, y: 0, z: 0}
 --- !u!198 &4851699020733345099
@@ -14939,7 +14942,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 814414154194139659}
+  m_Father: {fileID: 7329285242492104263}
   m_LocalEulerAnglesHint: {x: -90, y: 0, z: 0}
 --- !u!198 &6131401696021784830
 ParticleSystem:

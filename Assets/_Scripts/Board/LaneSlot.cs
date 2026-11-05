@@ -5,13 +5,14 @@ using UnityEngine;
 public class LaneSlot : MonoBehaviour
 {
     public Signal OnShiftDone = new Signal();
+    public Signal<Chicken> OnChickenChanged = new();
     
     [SerializeField] private bool isBackSlot = false;
     
     private Chicken currentChicken;
 
-    public bool HasChicken => currentChicken != null;
-    public Chicken GetChicken => currentChicken;
+    public bool HasLivingChicken => currentChicken != null && currentChicken.HealthModule.Health > 0;
+    public Chicken Chicken => currentChicken;
     
 
     private void Start()
@@ -28,6 +29,8 @@ public class LaneSlot : MonoBehaviour
         currentChicken.transform.localPosition = Vector3.zero;
         
         chicken.Shooting = !isBackSlot;
+        
+        OnChickenChanged.Fire(currentChicken);
     }
 
     public void ShiftChicken()
@@ -41,9 +44,9 @@ public class LaneSlot : MonoBehaviour
         targetPos *= 1.5f;
         var time = 0f;
 
-        while (time < 1)
+        while (time < .5f)
         {
-            var pos = Vector3.Lerp(Vector3.zero, targetPos, time);
+            var pos = Vector3.Lerp(Vector3.zero, targetPos, time / .5f);
             currentChicken.transform.localPosition = pos;
             
             time += Time.deltaTime;
