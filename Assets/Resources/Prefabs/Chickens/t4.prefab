@@ -9902,11 +9902,26 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c14e7102a5e896e40b060fcecb0b7c99, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Chicken
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes:
+    - Name: passiveEffectTemplate
+      Entry: 6
+      Data: 
   parameters:
     maxHealth: 100
+    regen: 0
     damage: 0
     cooldown: 5
-  particle: {fileID: 4074896023632024164}
+    shiftDuration: 0
+  mainWeapon: {fileID: 4074896023632024164}
+  shiftWeapon: {fileID: 0}
   healthModule: {fileID: 4723822029598590976}
 --- !u!114 &4723822029598590976
 MonoBehaviour:

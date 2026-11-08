@@ -6,7 +6,7 @@ public class BoardManager : FractaManager
 {
     [SerializeField] private SignalRack inputSignalRack;
     [SerializeField] private List<Lane> lanes;
-
+    
 
     private void Start()
     {

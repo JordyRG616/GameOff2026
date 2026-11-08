@@ -1,12 +1,17 @@
 using System;
+using System.Collections;
+using Sirenix.OdinInspector;
 using UnityEngine;
 
-public class Chicken : MonoBehaviour
+public class Chicken : SerializedMonoBehaviour
 {
     [SerializeField] private ChickenParameters parameters;
     [Space]
-    [SerializeField] private ParticleSystem particle;
+    [SerializeField] private ParticleSystem mainWeapon;
+    [SerializeField] private ParticleSystem shiftWeapon;
     [SerializeField] private HealthModule healthModule;
+    [Space]
+    [SerializeField] private PassiveEffect passiveEffectTemplate;
     
     private float cooldownTimer;
     private float regenTimer;
@@ -14,6 +19,8 @@ public class Chicken : MonoBehaviour
     private bool _shooting = false;
     private SpriteRenderer spriteRenderer;
 
+    private PassiveEffect currentPassiveEffect;
+    
     public HealthModule HealthModule => healthModule;
     public ChickenParameters Parameters => parameters;
     
@@ -35,6 +42,8 @@ public class Chicken : MonoBehaviour
         healthModule.Initialize(parameters.maxHealth);
         healthModule.OnDeath.Enlist(Deactivate);
         healthModule.OnDamageTaken.Enlist(DoDamageFeedback);
+
+        // currentPassiveEffect = passiveEffectTemplate.Clone();
     }
 
     private void DoDamageFeedback(HealthStatus status)
@@ -96,7 +105,32 @@ public class Chicken : MonoBehaviour
 
     private void Fire()
     {
-        particle.Play();
+        mainWeapon.Play();
+    }
+
+    public void Shift()
+    {
+        StartCoroutine(DoShiftEffect());
+    }
+
+    public void ApplyPassive(Chicken targetChicken)
+    {
+        // currentPassiveEffect.ApplyToChicken(targetChicken);
+    }
+
+    public void RemovePassive(Chicken targetChicken)
+    {
+        // currentPassiveEffect.RemoveFromChicken(targetChicken);
+    }
+
+    private IEnumerator DoShiftEffect()
+    {
+        shiftWeapon.Play();
+        
+        yield return new WaitForSeconds(parameters.shiftDuration);
+        
+        shiftWeapon.Stop();
+        Shooting = true;
     }
 
     public void TakeDamage(float damage)
@@ -112,4 +146,5 @@ public class ChickenParameters
     public int regen;
     public float damage;
     public float cooldown;
+    public float shiftDuration;
 }

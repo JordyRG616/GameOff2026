@@ -8,6 +8,7 @@ public class LaneSlot : MonoBehaviour
     public Signal<Chicken> OnChickenChanged = new();
     
     [SerializeField] private bool isBackSlot = false;
+    [SerializeField] private LaneSlot neighbourSlot = null;
     
     private Chicken currentChicken;
 
@@ -19,22 +20,34 @@ public class LaneSlot : MonoBehaviour
     {
         var chicken = GetComponentInChildren<Chicken>();
         
-        ReceiveChicken(chicken);
+        ReceiveChicken(chicken, false);
     }
 
-    public void ReceiveChicken(Chicken chicken)
+    public void ReceiveChicken(Chicken chicken, bool doShift = true)
     {
         currentChicken = chicken;
         currentChicken.transform.SetParent(transform);
         currentChicken.transform.localPosition = Vector3.zero;
-        
-        chicken.Shooting = !isBackSlot;
+
+        if (!isBackSlot && doShift)
+        {
+            currentChicken.Shift();
+        }
+        else
+        {
+            currentChicken.ApplyPassive(neighbourSlot.currentChicken);
+        }
         
         OnChickenChanged.Fire(currentChicken);
     }
 
     public void ShiftChicken()
     {
+        if (isBackSlot)
+        {
+            currentChicken.RemovePassive(neighbourSlot.currentChicken);
+        }
+        
         StartCoroutine(MoveChicken());
     }
 
