@@ -12,6 +12,7 @@ public class ChickenWeapon : MonoBehaviour
         {
             var damage = chicken.Parameters.damage;
             enemy.TakeDamage(damage);
+            chicken.OnEnemyHit.Fire(enemy);
         }
     }
 }

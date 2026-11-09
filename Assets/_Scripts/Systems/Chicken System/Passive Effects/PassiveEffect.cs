@@ -156,18 +156,46 @@ public class AoePassive : PassiveEffect<AoePassive>
     
     public override void ApplyToChicken(Chicken chicken)
     {
-        
+        chicken.SetAoEActive(true);
     }
 
     public override void RemoveFromChicken(Chicken chicken)
     {
+        chicken.SetAoEActive(false);
     }
 
     public override AoePassive CreateClone()
     {
-        return new AoePassive
-        {
+        return new AoePassive();
+    }
+}
 
+[System.Serializable]
+public class BurnPassive : PassiveEffect<BurnPassive>
+{
+    [SerializeField] private float burnDuration;
+    
+    
+    public override void ApplyToChicken(Chicken chicken)
+    {
+        chicken.OnEnemyHit.Enlist(ApplyBurn);
+    }
+
+    private void ApplyBurn(Enemy enemy)
+    {
+        enemy.HealthModule.ReceiveBurn(burnDuration);
+    }
+
+    public override void RemoveFromChicken(Chicken chicken)
+    {
+        chicken.OnEnemyHit.Delist(ApplyBurn);
+    }
+
+    public override BurnPassive CreateClone()
+    {
+        return new BurnPassive
+        {
+            burnDuration = burnDuration
         };
     }
 }

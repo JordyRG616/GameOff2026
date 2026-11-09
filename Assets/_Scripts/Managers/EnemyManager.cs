@@ -128,4 +128,9 @@ public class EnemyManager : FractaManager
         inactiveEnemies.Enqueue(enemy);
         obj.SetActive(false);
     }
+
+    public Enemy GetRandomEnemy()
+    {
+        return activeEnemies.GetRandom();
+    }
 }

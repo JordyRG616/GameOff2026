@@ -115,8 +115,20 @@ MonoBehaviour:
     PrefabModificationsReferencedUnityObjects: []
     PrefabModifications: []
     SerializationNodes:
+    - Name: OnEnemyHit
+      Entry: 7
+      Data: 0|Signal`1[[Enemy, Assembly-CSharp]], Assembly-CSharp-firstpass
+    - Name: 
+      Entry: 8
+      Data: 
     - Name: passiveEffectTemplate
-      Entry: 6
+      Entry: 7
+      Data: 1|BurnPassive, Assembly-CSharp
+    - Name: burnDuration
+      Entry: 4
+      Data: 2
+    - Name: 
+      Entry: 8
       Data: 
   parameters:
     maxHealth: 100
@@ -127,6 +139,12 @@ MonoBehaviour:
   mainWeapon: {fileID: 6926910768000029481}
   shiftWeapon: {fileID: 0}
   healthModule: {fileID: -2815313896543305188}
+  AoEActivationEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  AoEDeactivationEvent:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!114 &-2815313896543305188
 MonoBehaviour:
   m_ObjectHideFlags: 0

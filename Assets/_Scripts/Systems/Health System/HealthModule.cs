@@ -1,13 +1,18 @@
+using System;
 using UnityEngine;
 
 public class HealthModule : MonoBehaviour
 {
+    private static readonly float burnDamage = 1f;
+    
     public Signal<HealthStatus> OnDamageTaken = new();
     public Signal<GameObject> OnDeath = new();
     
     [SerializeField] private int maxHealth;
     
     private float _health;
+    private float burnDuration;
+    private float burnTimer;
 
     public float Health
     {
@@ -47,6 +52,29 @@ public class HealthModule : MonoBehaviour
         var increment = Mathf.RoundToInt((1 + percentage) * maxHealth);
         maxHealth += increment;
         Health += increment;
+    }
+
+    public void ReceiveBurn(float burnDuration)
+    {
+        this.burnDuration += burnDuration;
+    }
+
+    private void Update()
+    {
+        if (burnDuration > 0)
+        {
+            burnDuration -= Time.deltaTime;
+            burnTimer += Time.deltaTime;
+            
+            if(burnTimer >= 1)
+                Health -= burnDamage;
+
+            if (burnDuration <= 0)
+            {
+                burnDuration = 0;
+                burnTimer = 0;
+            }
+        }
     }
 }
 

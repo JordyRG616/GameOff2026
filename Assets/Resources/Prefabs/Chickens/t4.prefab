@@ -9899,7 +9899,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 5639260059525161734}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c14e7102a5e896e40b060fcecb0b7c99, type: 3}
+  m_Script: {fileID: 11500000, guid: d8f6f5bdd81bcd84ba8b1b72892c785a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Chicken
   serializationData:
@@ -9911,18 +9911,37 @@ MonoBehaviour:
     PrefabModificationsReferencedUnityObjects: []
     PrefabModifications: []
     SerializationNodes:
+    - Name: OnEnemyHit
+      Entry: 7
+      Data: 0|Signal`1[[Enemy, Assembly-CSharp]], Assembly-CSharp-firstpass
+    - Name: 
+      Entry: 8
+      Data: 
     - Name: passiveEffectTemplate
-      Entry: 6
+      Entry: 7
+      Data: 1|SwitchPassive, Assembly-CSharp
+    - Name: cooldown
+      Entry: 4
+      Data: 5
+    - Name: 
+      Entry: 8
       Data: 
   parameters:
     maxHealth: 100
     regen: 0
     damage: 0
     cooldown: 5
-    shiftDuration: 0
+    shiftDuration: 1
   mainWeapon: {fileID: 4074896023632024164}
   shiftWeapon: {fileID: 0}
   healthModule: {fileID: 4723822029598590976}
+  AoEActivationEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  AoEDeactivationEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  freezeDuration: 1
 --- !u!114 &4723822029598590976
 MonoBehaviour:
   m_ObjectHideFlags: 0

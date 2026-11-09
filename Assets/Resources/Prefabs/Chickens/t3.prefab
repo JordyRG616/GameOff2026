@@ -29521,7 +29521,10 @@ MonoBehaviour:
     PrefabModifications: []
     SerializationNodes:
     - Name: passiveEffectTemplate
-      Entry: 6
+      Entry: 7
+      Data: 0|AoePassive, Assembly-CSharp
+    - Name: 
+      Entry: 8
       Data: 
   parameters:
     maxHealth: 60
@@ -29532,6 +29535,12 @@ MonoBehaviour:
   mainWeapon: {fileID: 2131645907504443871}
   shiftWeapon: {fileID: 6534486943270126819}
   healthModule: {fileID: 142337961656003569}
+  AoEActivationEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  AoEDeactivationEvent:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!114 &142337961656003569
 MonoBehaviour:
   m_ObjectHideFlags: 0

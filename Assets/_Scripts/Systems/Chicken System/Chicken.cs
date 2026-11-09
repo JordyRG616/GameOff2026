@@ -2,9 +2,12 @@ using System;
 using System.Collections;
 using Sirenix.OdinInspector;
 using UnityEngine;
+using UnityEngine.Events;
 
 public class Chicken : SerializedMonoBehaviour
 {
+    public Signal<Enemy> OnEnemyHit = new();
+    
     [SerializeField] private ChickenParameters parameters;
     [Space]
     [SerializeField] private ParticleSystem mainWeapon;
@@ -12,6 +15,10 @@ public class Chicken : SerializedMonoBehaviour
     [SerializeField] private HealthModule healthModule;
     [Space]
     [SerializeField] private PassiveEffect passiveEffectTemplate;
+    [Space] 
+    [SerializeField] private UnityEvent AoEActivationEvent;
+    [SerializeField] private UnityEvent AoEDeactivationEvent;
+
     
     private float cooldownTimer;
     private float regenTimer;
@@ -35,7 +42,7 @@ public class Chicken : SerializedMonoBehaviour
     }
 
 
-    private void Start()
+    protected virtual void Start()
     {
         spriteRenderer = GetComponent<SpriteRenderer>();
         
@@ -43,7 +50,7 @@ public class Chicken : SerializedMonoBehaviour
         healthModule.OnDeath.Enlist(Deactivate);
         healthModule.OnDamageTaken.Enlist(DoDamageFeedback);
 
-        // currentPassiveEffect = passiveEffectTemplate.Clone();
+        currentPassiveEffect = passiveEffectTemplate.Clone();
     }
 
     private void DoDamageFeedback(HealthStatus status)
@@ -103,39 +110,47 @@ public class Chicken : SerializedMonoBehaviour
         }
     }
 
-    private void Fire()
+    protected virtual void Fire()
     {
         mainWeapon.Play();
     }
 
-    public void Shift()
+    public virtual void Shift()
     {
         StartCoroutine(DoShiftEffect());
     }
 
     public void ApplyPassive(Chicken targetChicken)
     {
-        // currentPassiveEffect.ApplyToChicken(targetChicken);
+        currentPassiveEffect.ApplyToChicken(targetChicken);
     }
 
     public void RemovePassive(Chicken targetChicken)
     {
-        // currentPassiveEffect.RemoveFromChicken(targetChicken);
+        currentPassiveEffect.RemoveFromChicken(targetChicken);
     }
 
     private IEnumerator DoShiftEffect()
     {
-        shiftWeapon.Play();
+        shiftWeapon?.Play();
         
         yield return new WaitForSeconds(parameters.shiftDuration);
         
-        shiftWeapon.Stop();
+        shiftWeapon?.Stop();
         Shooting = true;
     }
 
     public void TakeDamage(float damage)
     {
         healthModule.Health -= damage;
+    }
+
+    public void SetAoEActive(bool active)
+    {
+        if(active)
+            AoEActivationEvent?.Invoke();
+        else
+            AoEDeactivationEvent?.Invoke();
     }
 }
 

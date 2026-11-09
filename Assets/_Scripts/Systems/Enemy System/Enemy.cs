@@ -1,4 +1,5 @@
 using System;
+using System.Collections;
 using UnityEngine;
 
 public class Enemy : MonoBehaviour
@@ -13,6 +14,8 @@ public class Enemy : MonoBehaviour
     private float hitTimer;
     private Chicken currentTarget;
     private LaneSlot currentLaneSlot;
+    private bool frozen;
+    private int direction = 1;
         
     public HealthModule HealthModule => healthModule;
 
@@ -20,6 +23,9 @@ public class Enemy : MonoBehaviour
     private void OnEnable()
     {
         healthModule.Initialize();
+
+        direction = 1;
+        transform.localScale = Vector3.one * .21f;
     }
 
     private void Update()
@@ -37,7 +43,8 @@ public class Enemy : MonoBehaviour
             return;
         }
         
-        transform.position += Vector3.left * (speed * Time.deltaTime);
+        if(!frozen)
+            transform.position += Vector3.left * (speed * Time.deltaTime * direction);
     }
 
     public void TakeDamage(float damage)
@@ -80,5 +87,25 @@ public class Enemy : MonoBehaviour
         
         currentTarget = null;
         currentLaneSlot = null;
+    }
+
+    public void SetFrozen(float freezeDuration)
+    {
+        StartCoroutine(ManageFreeze(freezeDuration));
+    }
+
+    private IEnumerator ManageFreeze(float freezeDuration)
+    {
+        frozen = true;
+        
+        yield return new WaitForSeconds(freezeDuration);
+        
+        frozen = false;
+    }
+
+    public void Charm()
+    {
+        direction = -1;
+        transform.localScale = Vector3.one * -.21f;
     }
 }
