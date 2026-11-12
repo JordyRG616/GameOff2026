@@ -9,8 +9,15 @@ public class EnemyManager : FractaManager
     [SerializeField] private float spawnTime = 10f;
     [Space]
     [SerializeField] private Enemy enemyPrefab;
+    [SerializeField] private List<EnemyBatch> batches;
     [SerializeField] private List<float> laneHeights;
 
+    private int batchIndex = 0;
+    private EnemyBatch currentBatch;
+
+    private int spawnedEnemies = 0;
+    private int killedEnemies = 0;
+    
     private List<Enemy> allEnemies = new();
     private Queue<Enemy> inactiveEnemies = new();
 
@@ -19,7 +26,18 @@ public class EnemyManager : FractaManager
     
     private void Start()
     {
+        StartNextBatch();
         StartCoroutine(SpawnEnemies());
+    }
+
+    private void StartNextBatch()
+    {
+        spawnedEnemies = 0;
+        killedEnemies = 0;
+        
+        currentBatch = batches[batchIndex];
+        spawnTime = currentBatch.spawnTime;
+        batchIndex++;
     }
 
     private IEnumerator SpawnEnemies()
@@ -27,6 +45,12 @@ public class EnemyManager : FractaManager
         while (true)
         {
             SpawnEnemy();
+            
+            spawnedEnemies++;
+            
+            if(spawnedEnemies == currentBatch.enemyAmount)
+                yield break;
+            
             yield return new WaitForSeconds(spawnTime);
         }
     }
@@ -127,10 +151,29 @@ public class EnemyManager : FractaManager
         var enemy = obj.GetComponent<Enemy>();
         inactiveEnemies.Enqueue(enemy);
         obj.SetActive(false);
+        
+        killedEnemies++;
+
+        if (killedEnemies == currentBatch.enemyAmount)
+        {
+            if (!currentBatch.last)
+            {
+                StartNextBatch();
+                StartCoroutine(SpawnEnemies());
+            }
+        }
     }
 
     public Enemy GetRandomEnemy()
     {
         return activeEnemies.GetRandom();
     }
+}
+
+[System.Serializable]
+public struct EnemyBatch
+{
+    public int enemyAmount;
+    public float spawnTime;
+    public bool last;
 }

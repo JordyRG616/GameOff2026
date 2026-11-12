@@ -9,6 +9,7 @@ public class HealthModule : MonoBehaviour
     public Signal<GameObject> OnDeath = new();
     
     [SerializeField] private int maxHealth;
+    [SerializeField] private bool autoInitialize;
     
     private float _health;
     private float burnDuration;
@@ -29,6 +30,14 @@ public class HealthModule : MonoBehaviour
         }
     }
 
+
+    private void Start()
+    {
+        if (autoInitialize)
+        {
+            Initialize();
+        }
+    }
 
     public void Initialize()
     {

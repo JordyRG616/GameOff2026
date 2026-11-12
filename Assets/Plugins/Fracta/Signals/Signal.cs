@@ -37,7 +37,7 @@ public class Signal<T> : ISignal
 
     public void Fire(T arg)
     {
-        callback.Invoke(arg);
+        callback?.Invoke(arg);
     }
 
     public void Enlist(Action<T> callback)

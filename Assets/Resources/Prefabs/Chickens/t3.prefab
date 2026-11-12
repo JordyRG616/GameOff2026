@@ -48,7 +48,7 @@ ParticleSystem:
   cullingMode: 0
   ringBufferMode: 0
   ringBufferLoopRange: {x: 0, y: 1}
-  emitterVelocityMode: 1
+  emitterVelocityMode: 0
   looping: 0
   prewarm: 0
   playOnAwake: 0
@@ -170,7 +170,7 @@ ParticleSystem:
     startSpeed:
       serializedVersion: 2
       minMaxState: 0
-      scalar: 5.96
+      scalar: 0
       minScalar: 5
       maxCurve:
         serializedVersion: 2
@@ -665,14 +665,14 @@ ParticleSystem:
   ShapeModule:
     serializedVersion: 6
     enabled: 1
-    type: 10
+    type: 12
     angle: 25
     length: 5
     boxThickness: {x: 0, y: 0, z: 0}
     radiusThickness: 1
     donutRadius: 0.2
     m_Position: {x: 0, y: 0, z: 0}
-    m_Rotation: {x: 0, y: 0, z: 45}
+    m_Rotation: {x: 0, y: 0, z: -27.67}
     m_Scale: {x: 1, y: 1, z: 1}
     placementMode: 0
     m_MeshMaterialIndex: 0
@@ -752,8 +752,8 @@ ParticleSystem:
     sphericalDirectionAmount: 0
     randomPositionAmount: 0
     radius:
-      value: 0.0001
-      mode: 0
+      value: 1.2
+      mode: 3
       spread: 0
       speed:
         serializedVersion: 2
@@ -3848,7 +3848,7 @@ ParticleSystem:
         m_RotationOrder: 4
     minKillSpeed: 0
     maxKillSpeed: 10000
-    radiusScale: 0.44
+    radiusScale: 0.35
     collidesWith:
       serializedVersion: 2
       m_Bits: 64
@@ -29520,16 +29520,22 @@ MonoBehaviour:
     PrefabModificationsReferencedUnityObjects: []
     PrefabModifications: []
     SerializationNodes:
+    - Name: OnEnemyHit
+      Entry: 7
+      Data: 0|Signal`1[[Enemy, Assembly-CSharp]], Assembly-CSharp-firstpass
+    - Name: 
+      Entry: 8
+      Data: 
     - Name: passiveEffectTemplate
       Entry: 7
-      Data: 0|AoePassive, Assembly-CSharp
+      Data: 1|AoePassive, Assembly-CSharp
     - Name: 
       Entry: 8
       Data: 
   parameters:
     maxHealth: 60
     regen: 0
-    damage: 20
+    damage: 10
     cooldown: 5
     shiftDuration: 2
   mainWeapon: {fileID: 2131645907504443871}
@@ -29554,6 +29560,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HealthModule
   maxHealth: 0
+  autoInitialize: 0
 --- !u!1 &7383088617251238894
 GameObject:
   m_ObjectHideFlags: 0
@@ -34496,7 +34503,7 @@ ParticleSystem:
   cullingMode: 0
   ringBufferMode: 0
   ringBufferLoopRange: {x: 0, y: 1}
-  emitterVelocityMode: 1
+  emitterVelocityMode: 0
   looping: 0
   prewarm: 0
   playOnAwake: 0
@@ -35113,14 +35120,14 @@ ParticleSystem:
   ShapeModule:
     serializedVersion: 6
     enabled: 1
-    type: 10
+    type: 12
     angle: 25
     length: 5
     boxThickness: {x: 0, y: 0, z: 0}
     radiusThickness: 1
     donutRadius: 0.2
     m_Position: {x: 0, y: 0, z: 0}
-    m_Rotation: {x: 0, y: 0, z: 0}
+    m_Rotation: {x: 0, y: 0, z: -27.67}
     m_Scale: {x: 1, y: 1, z: 1}
     placementMode: 0
     m_MeshMaterialIndex: 0
@@ -35200,8 +35207,8 @@ ParticleSystem:
     sphericalDirectionAmount: 0
     randomPositionAmount: 0
     radius:
-      value: 1.5
-      mode: 0
+      value: 1.2
+      mode: 3
       spread: 0
       speed:
         serializedVersion: 2
@@ -35429,7 +35436,7 @@ ParticleSystem:
       countCurve:
         serializedVersion: 2
         minMaxState: 0
-        scalar: 16
+        scalar: 8
         minScalar: 30
         maxCurve:
           serializedVersion: 2
@@ -38296,7 +38303,7 @@ ParticleSystem:
         m_RotationOrder: 4
     minKillSpeed: 0
     maxKillSpeed: 10000
-    radiusScale: 0.44
+    radiusScale: 0.35
     collidesWith:
       serializedVersion: 2
       m_Bits: 64

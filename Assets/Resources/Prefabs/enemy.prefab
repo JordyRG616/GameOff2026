@@ -5005,7 +5005,7 @@ MonoBehaviour:
   healthModule: {fileID: -3943744999807852991}
   damageFeedback: {fileID: 4851699020733345099}
   speed: 1
-  damage: 5
+  damage: 10
   hitCooldown: 2
 --- !u!70 &679901539404537781
 CapsuleCollider2D:
@@ -5057,6 +5057,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HealthModule
   maxHealth: 15
+  autoInitialize: 0
 --- !u!1 &4983858828250932531
 GameObject:
   m_ObjectHideFlags: 0

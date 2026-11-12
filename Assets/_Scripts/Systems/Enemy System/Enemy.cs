@@ -20,6 +20,11 @@ public class Enemy : MonoBehaviour
     public HealthModule HealthModule => healthModule;
 
 
+    private void Start()
+    {
+        healthModule.OnDeath.Enlist(ClearTarget);
+    }
+
     private void OnEnable()
     {
         healthModule.Initialize();
@@ -65,6 +70,13 @@ public class Enemy : MonoBehaviour
                 hitTimer = 0f;
             }
         }
+
+        if (other.gameObject.CompareTag("House"))
+        {
+            var health = other.gameObject.GetComponent<HealthModule>();
+            health.Health -= 1;
+            healthModule.Health -= 9999;
+        }
     }
 
     private void ChangeChicken(Chicken chicken)
@@ -82,6 +94,9 @@ public class Enemy : MonoBehaviour
 
     private void ClearTarget(GameObject obj)
     {
+        if(currentTarget == null)
+            return;
+        
         currentTarget.HealthModule.OnDeath.Delist(ClearTarget);
         currentLaneSlot.OnChickenChanged.Delist(ChangeChicken);
         

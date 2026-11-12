@@ -122,12 +122,12 @@ public class Chicken : SerializedMonoBehaviour
 
     public void ApplyPassive(Chicken targetChicken)
     {
-        currentPassiveEffect.ApplyToChicken(targetChicken);
+        currentPassiveEffect?.ApplyToChicken(targetChicken);
     }
 
     public void RemovePassive(Chicken targetChicken)
     {
-        currentPassiveEffect.RemoveFromChicken(targetChicken);
+        currentPassiveEffect?.RemoveFromChicken(targetChicken);
     }
 
     private IEnumerator DoShiftEffect()

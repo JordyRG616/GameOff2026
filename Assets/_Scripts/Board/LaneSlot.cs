@@ -16,7 +16,7 @@ public class LaneSlot : MonoBehaviour
     public Chicken Chicken => currentChicken;
     
 
-    private void Start()
+    private void Awake()
     {
         var chicken = GetComponentInChildren<Chicken>();
         
@@ -25,20 +25,41 @@ public class LaneSlot : MonoBehaviour
 
     public void ReceiveChicken(Chicken chicken, bool doShift = true)
     {
+        if (currentChicken != null)
+        {
+            currentChicken.HealthModule.OnDeath.Delist(CheckDeath);
+        }
+        
         currentChicken = chicken;
         currentChicken.transform.SetParent(transform);
         currentChicken.transform.localPosition = Vector3.zero;
 
-        if (!isBackSlot && doShift)
+        if (!isBackSlot)
         {
-            currentChicken.Shift();
+            if (doShift)
+                currentChicken.Shift();
+            else
+                currentChicken.Shooting = true;
         }
         else
         {
+            currentChicken.Shooting = false;
             currentChicken.ApplyPassive(neighbourSlot.currentChicken);
         }
         
+        currentChicken.HealthModule.OnDeath.Enlist(CheckDeath);
         OnChickenChanged.Fire(currentChicken);
+    }
+
+    private void CheckDeath(GameObject obj)
+    {
+        if (!isBackSlot)
+        {
+            if (neighbourSlot.HasLivingChicken)
+            {
+                neighbourSlot.currentChicken.Shift();
+            }
+        }
     }
 
     public void ShiftChicken()
