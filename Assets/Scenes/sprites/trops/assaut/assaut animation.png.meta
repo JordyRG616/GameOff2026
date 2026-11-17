@@ -1,37 +1,49 @@
 fileFormatVersion: 2
-guid: 47c4d0431fa1cda4c8466d1d3c67f56f
+guid: 0bc1878c3f244f548b81f433776d60de
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 5411236756339861419
-    second: Flame trower spritesheet_0
+      213: 2360009017571489029
+    second: assaut animation_0
   - first:
-      213: 5594564263690356861
-    second: Flame trower spritesheet_1
+      213: 742098402406114763
+    second: assaut animation_1
   - first:
-      213: 5722126002640949955
-    second: Flame trower spritesheet_2
+      213: -937963042980747086
+    second: assaut animation_2
   - first:
-      213: -2347806147428395934
-    second: Flame trower spritesheet_3
+      213: -3123705232963455755
+    second: assaut animation_3
   - first:
-      213: 5683765315316322855
-    second: Flame trower spritesheet_4
+      213: -7851960402863821479
+    second: assaut animation_4
   - first:
-      213: -1685619601507230698
-    second: Flame trower spritesheet_5
+      213: 4595025695797974562
+    second: assaut animation_5
   - first:
-      213: -6528801986366488059
-    second: Flame trower spritesheet_6
+      213: -6518477712767427914
+    second: assaut animation_6
   - first:
-      213: 1441352451969749419
-    second: Flame trower spritesheet_7
+      213: -1037197593517348929
+    second: assaut animation_7
   - first:
-      213: -6412421532461230510
-    second: Flame trower spritesheet_8
+      213: -4697310460146026514
+    second: assaut animation_8
   - first:
-      213: 6677261563298594864
-    second: Flame trower spritesheet_9
+      213: 2608516150414262094
+    second: assaut animation_9
+  - first:
+      213: -2142768828584335150
+    second: assaut animation_10
+  - first:
+      213: -3171856552252289151
+    second: assaut animation_11
+  - first:
+      213: 5510874589643263146
+    second: assaut animation_12
+  - first:
+      213: 5822218289169676766
+    second: assaut animation_13
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -127,13 +139,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Flame trower spritesheet_0
+      name: assaut animation_0
       rect:
         serializedVersion: 2
         x: 0
-        y: 2048
-        width: 1024
-        height: 1024
+        y: 2055
+        width: 1027
+        height: 1027
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -142,20 +154,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: ba7ac21f823981b40800000000000000
-      internalID: 5411236756339861419
+      spriteID: 505311792bf60c020800000000000000
+      internalID: 2360009017571489029
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Flame trower spritesheet_1
+      name: assaut animation_1
       rect:
         serializedVersion: 2
-        x: 1024
-        y: 2048
-        width: 1024
-        height: 1024
+        x: 1027
+        y: 2055
+        width: 1027
+        height: 1027
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -164,20 +176,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: d78cb5a7e82e3ad40800000000000000
-      internalID: 5594564263690356861
+      spriteID: bc52dcfa0967c4a00800000000000000
+      internalID: 742098402406114763
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Flame trower spritesheet_2
+      name: assaut animation_2
       rect:
         serializedVersion: 2
-        x: 2048
-        y: 2048
-        width: 1024
-        height: 1024
+        x: 2054
+        y: 2055
+        width: 1027
+        height: 1027
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -186,20 +198,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 3c290734843196f40800000000000000
-      internalID: 5722126002640949955
+      spriteID: 2b820baf49fabf2f0800000000000000
+      internalID: -937963042980747086
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Flame trower spritesheet_4
+      name: assaut animation_3
       rect:
         serializedVersion: 2
-        x: 1024
-        y: 1024
-        width: 1024
-        height: 1024
+        x: 3081
+        y: 2055
+        width: 1027
+        height: 1027
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -208,20 +220,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 7229d1eb07ac0ee40800000000000000
-      internalID: 5683765315316322855
+      spriteID: 5f43f2604ae56a4d0800000000000000
+      internalID: -3123705232963455755
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Flame trower spritesheet_6
+      name: assaut animation_4
       rect:
         serializedVersion: 2
         x: 0
-        y: 0
-        width: 1024
-        height: 1024
+        y: 1028
+        width: 1027
+        height: 1027
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -230,20 +242,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 502c2c93f290565a0800000000000000
-      internalID: -6528801986366488059
+      spriteID: 95d6ed47d9b380390800000000000000
+      internalID: -7851960402863821479
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Flame trower spritesheet_7
+      name: assaut animation_5
       rect:
         serializedVersion: 2
-        x: 1024
-        y: 0
-        width: 1024
-        height: 1024
+        x: 1027
+        y: 1028
+        width: 1027
+        height: 1027
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -252,52 +264,96 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: ba19bcf1b66b00410800000000000000
-      internalID: 1441352451969749419
+      spriteID: 22694db568fc4cf30800000000000000
+      internalID: 4595025695797974562
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Flame trower spritesheet_3
+      name: assaut animation_6
+      rect:
+        serializedVersion: 2
+        x: 2054
+        y: 1028
+        width: 1027
+        height: 1027
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ba523e7e07b985a0800000000000000
+      internalID: -6518477712767427914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: assaut animation_7
+      rect:
+        serializedVersion: 2
+        x: 3081
+        y: 1028
+        width: 1027
+        height: 1027
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb72284b8422b91f0800000000000000
+      internalID: -1037197593517348929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: assaut animation_8
       rect:
         serializedVersion: 2
         x: 0
-        y: 1024
-        width: 1024
-        height: 1024
+        y: 1
+        width: 1027
+        height: 1027
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 283300116f1d9194d8576bcecffe4885
-      internalID: -2347806147428395934
+      spriteID: ee7f44f160dcfceb0800000000000000
+      internalID: -4697310460146026514
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Flame trower spritesheet_5
+      name: assaut animation_9
       rect:
         serializedVersion: 2
-        x: 2048
-        y: 1024
-        width: 1024
-        height: 1024
+        x: 1027
+        y: 1
+        width: 1027
+        height: 1027
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: ebec962167366c244a2ba80a0465d808
-      internalID: -1685619601507230698
+      spriteID: e4fbf484e9f433420800000000000000
+      internalID: 2608516150414262094
       vertices: []
       indices: 
       edges: []
@@ -306,7 +362,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 7047eccea79a73b49b9fc5b54cbc7e7a
+    spriteID: ae494b1003404c04397fc4db4b4501c5
     internalID: 0
     vertices: []
     indices: 
@@ -316,16 +372,18 @@ TextureImporter:
     spriteCustomMetadata:
       entries:
       - key: SpriteEditor.SliceSettings
-        value: '{"sliceOnImport":false,"gridCellCount":{"x":3.0,"y":3.0},"gridSpriteSize":{"x":1024.0,"y":1024.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":3.0},"gridSpriteSize":{"x":1027.0,"y":1027.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      Flame trower spritesheet_0: 5411236756339861419
-      Flame trower spritesheet_1: 5594564263690356861
-      Flame trower spritesheet_2: 5722126002640949955
-      Flame trower spritesheet_3: -2347806147428395934
-      Flame trower spritesheet_4: 5683765315316322855
-      Flame trower spritesheet_5: -1685619601507230698
-      Flame trower spritesheet_6: -6528801986366488059
-      Flame trower spritesheet_7: 1441352451969749419
+      assaut animation_0: 2360009017571489029
+      assaut animation_1: 742098402406114763
+      assaut animation_2: -937963042980747086
+      assaut animation_3: -3123705232963455755
+      assaut animation_4: -7851960402863821479
+      assaut animation_5: 4595025695797974562
+      assaut animation_6: -6518477712767427914
+      assaut animation_7: -1037197593517348929
+      assaut animation_8: -4697310460146026514
+      assaut animation_9: 2608516150414262094
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

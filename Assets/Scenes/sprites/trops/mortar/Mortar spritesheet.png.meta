@@ -1,0 +1,486 @@
+fileFormatVersion: 2
+guid: 7ed2ab2069e702040bc6d93a0b94f709
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7698418939096714941
+    second: Mortar spritesheet_0
+  - first:
+      213: 361281393826535323
+    second: Mortar spritesheet_1
+  - first:
+      213: 2062996774936036995
+    second: Mortar spritesheet_2
+  - first:
+      213: 7714795892593176857
+    second: Mortar spritesheet_3
+  - first:
+      213: -957509995247253707
+    second: Mortar spritesheet_4
+  - first:
+      213: 3319161543208288270
+    second: Mortar spritesheet_5
+  - first:
+      213: 6118443895915559098
+    second: Mortar spritesheet_6
+  - first:
+      213: 4842718010254882690
+    second: Mortar spritesheet_7
+  - first:
+      213: -4139514366581439464
+    second: Mortar spritesheet_8
+  - first:
+      213: 676185903627072584
+    second: Mortar spritesheet_9
+  - first:
+      213: -1952344750704551463
+    second: Mortar spritesheet_10
+  - first:
+      213: 6112931418387187431
+    second: Mortar spritesheet_11
+  - first:
+      213: 2426356034806983670
+    second: Mortar spritesheet_12
+  - first:
+      213: 6669000906550441296
+    second: Mortar spritesheet_13
+  - first:
+      213: -7218069999119119711
+    second: Mortar spritesheet_14
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Mortar spritesheet_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3084
+        width: 1027
+        height: 1027
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 341300b43c8b92590800000000000000
+      internalID: -7698418939096714941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mortar spritesheet_1
+      rect:
+        serializedVersion: 2
+        x: 1027
+        y: 3084
+        width: 1027
+        height: 1027
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b971df67387830500800000000000000
+      internalID: 361281393826535323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mortar spritesheet_2
+      rect:
+        serializedVersion: 2
+        x: 2054
+        y: 3084
+        width: 1027
+        height: 1027
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 386c6d6f2ac31ac10800000000000000
+      internalID: 2062996774936036995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mortar spritesheet_3
+      rect:
+        serializedVersion: 2
+        x: 3081
+        y: 3084
+        width: 1027
+        height: 1027
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 911b8a45df5701b60800000000000000
+      internalID: 7714795892593176857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mortar spritesheet_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2057
+        width: 1027
+        height: 1027
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 537c6608bbd36b2f0800000000000000
+      internalID: -957509995247253707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mortar spritesheet_5
+      rect:
+        serializedVersion: 2
+        x: 1027
+        y: 2057
+        width: 1027
+        height: 1027
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e00411f76d7001e20800000000000000
+      internalID: 3319161543208288270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mortar spritesheet_6
+      rect:
+        serializedVersion: 2
+        x: 2054
+        y: 2057
+        width: 1027
+        height: 1027
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab834327e4419e450800000000000000
+      internalID: 6118443895915559098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mortar spritesheet_7
+      rect:
+        serializedVersion: 2
+        x: 3081
+        y: 2057
+        width: 1027
+        height: 1027
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 287f0ac5f5ac43340800000000000000
+      internalID: 4842718010254882690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mortar spritesheet_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1030
+        width: 1027
+        height: 1027
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 814894d9d9d7d86c0800000000000000
+      internalID: -4139514366581439464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mortar spritesheet_9
+      rect:
+        serializedVersion: 2
+        x: 1027
+        y: 1030
+        width: 1027
+        height: 1027
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84471db2f7b426900800000000000000
+      internalID: 676185903627072584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mortar spritesheet_10
+      rect:
+        serializedVersion: 2
+        x: 2054
+        y: 1030
+        width: 1027
+        height: 1027
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d9182f0bc0e7e4e0800000000000000
+      internalID: -1952344750704551463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mortar spritesheet_11
+      rect:
+        serializedVersion: 2
+        x: 3081
+        y: 1030
+        width: 1027
+        height: 1027
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e60b41ccbe75d450800000000000000
+      internalID: 6112931418387187431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mortar spritesheet_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3
+        width: 1027
+        height: 1027
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fbab4155f52ca120800000000000000
+      internalID: 2426356034806983670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mortar spritesheet_13
+      rect:
+        serializedVersion: 2
+        x: 1027
+        y: 3
+        width: 1027
+        height: 1027
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05572b99dfc0d8c50800000000000000
+      internalID: 6669000906550441296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 11dad4c8b35a7694187b791cb03d9d09
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":4.0},"gridSpriteSize":{"x":1027.0,"y":1027.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Mortar spritesheet_0: -7698418939096714941
+      Mortar spritesheet_1: 361281393826535323
+      Mortar spritesheet_10: -1952344750704551463
+      Mortar spritesheet_11: 6112931418387187431
+      Mortar spritesheet_12: 2426356034806983670
+      Mortar spritesheet_13: 6669000906550441296
+      Mortar spritesheet_2: 2062996774936036995
+      Mortar spritesheet_3: 7714795892593176857
+      Mortar spritesheet_4: -957509995247253707
+      Mortar spritesheet_5: 3319161543208288270
+      Mortar spritesheet_6: 6118443895915559098
+      Mortar spritesheet_7: 4842718010254882690
+      Mortar spritesheet_8: -4139514366581439464
+      Mortar spritesheet_9: 676185903627072584
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
