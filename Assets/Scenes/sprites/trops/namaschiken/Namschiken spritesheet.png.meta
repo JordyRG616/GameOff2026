@@ -1,0 +1,441 @@
+fileFormatVersion: 2
+guid: b1665ba38f67c2749bda9fda2d948da2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -909968165391138797
+    second: Namschiken spritesheet_0
+  - first:
+      213: 4772165291427236598
+    second: Namschiken spritesheet_1
+  - first:
+      213: 7433636737221865438
+    second: Namschiken spritesheet_2
+  - first:
+      213: 6765080351711966370
+    second: Namschiken spritesheet_3
+  - first:
+      213: -2224878005799553809
+    second: Namschiken spritesheet_4
+  - first:
+      213: -7141369983713619615
+    second: Namschiken spritesheet_5
+  - first:
+      213: -4736472002146278466
+    second: Namschiken spritesheet_6
+  - first:
+      213: 7731112078297671037
+    second: Namschiken spritesheet_7
+  - first:
+      213: -3208133293525302084
+    second: Namschiken spritesheet_8
+  - first:
+      213: -5457269214069766662
+    second: Namschiken spritesheet_9
+  - first:
+      213: 6632965918154997721
+    second: Namschiken spritesheet_10
+  - first:
+      213: -8204947909454766905
+    second: Namschiken spritesheet_11
+  - first:
+      213: 723179025508370534
+    second: Namschiken spritesheet_12
+  - first:
+      213: -7172544733947977639
+    second: Namschiken spritesheet_13
+  - first:
+      213: -5797055276596913579
+    second: Namschiken spritesheet_14
+  - first:
+      213: 1333914595794795342
+    second: Namschiken spritesheet_15
+  - first:
+      213: 2766219908049307438
+    second: Namschiken spritesheet_16
+  - first:
+      213: -5359125103271273724
+    second: Namschiken spritesheet_17
+  - first:
+      213: 6132692325457423638
+    second: Namschiken spritesheet_18
+  - first:
+      213: 5455070482181537156
+    second: Namschiken spritesheet_19
+  - first:
+      213: -1180308452125821277
+    second: Namschiken spritesheet_20
+  - first:
+      213: 366308037557760842
+    second: Namschiken spritesheet_21
+  - first:
+      213: 2133344578949804896
+    second: Namschiken spritesheet_22
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Namschiken spritesheet_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2055
+        width: 1027
+        height: 1027
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31082f856c42f53f0800000000000000
+      internalID: -909968165391138797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Namschiken spritesheet_1
+      rect:
+        serializedVersion: 2
+        x: 1027
+        y: 2055
+        width: 1027
+        height: 1027
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fa08fc6c032a3240800000000000000
+      internalID: 4772165291427236598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Namschiken spritesheet_2
+      rect:
+        serializedVersion: 2
+        x: 2054
+        y: 2055
+        width: 1027
+        height: 1027
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edf27673a35992760800000000000000
+      internalID: 7433636737221865438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Namschiken spritesheet_3
+      rect:
+        serializedVersion: 2
+        x: 3081
+        y: 2055
+        width: 1027
+        height: 1027
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a434c8acb462ed50800000000000000
+      internalID: 6765080351711966370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Namschiken spritesheet_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1028
+        width: 1027
+        height: 1027
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe4fcbbdd35af11e0800000000000000
+      internalID: -2224878005799553809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Namschiken spritesheet_5
+      rect:
+        serializedVersion: 2
+        x: 1027
+        y: 1028
+        width: 1027
+        height: 1027
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 161dc1f16d1c4ec90800000000000000
+      internalID: -7141369983713619615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Namschiken spritesheet_6
+      rect:
+        serializedVersion: 2
+        x: 2054
+        y: 1028
+        width: 1027
+        height: 1027
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb3ec771fcba44eb0800000000000000
+      internalID: -4736472002146278466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Namschiken spritesheet_7
+      rect:
+        serializedVersion: 2
+        x: 3081
+        y: 1028
+        width: 1027
+        height: 1027
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d752aa9597d6a4b60800000000000000
+      internalID: 7731112078297671037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Namschiken spritesheet_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1
+        width: 1027
+        height: 1027
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb4025754cb6a73d0800000000000000
+      internalID: -3208133293525302084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Namschiken spritesheet_9
+      rect:
+        serializedVersion: 2
+        x: 1027
+        y: 1
+        width: 1027
+        height: 1027
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af542bb4092e344b0800000000000000
+      internalID: -5457269214069766662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Namschiken spritesheet_10
+      rect:
+        serializedVersion: 2
+        x: 2054
+        y: 1
+        width: 1027
+        height: 1027
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dfb6ee0c570d0c50800000000000000
+      internalID: 6632965918154997721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 19aaf2a30b3628049841238522e7bc68
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":3.0},"gridSpriteSize":{"x":1027.0,"y":1027.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Namschiken spritesheet_0: -909968165391138797
+      Namschiken spritesheet_1: 4772165291427236598
+      Namschiken spritesheet_10: 6632965918154997721
+      Namschiken spritesheet_2: 7433636737221865438
+      Namschiken spritesheet_3: 6765080351711966370
+      Namschiken spritesheet_4: -2224878005799553809
+      Namschiken spritesheet_5: -7141369983713619615
+      Namschiken spritesheet_6: -4736472002146278466
+      Namschiken spritesheet_7: 7731112078297671037
+      Namschiken spritesheet_8: -3208133293525302084
+      Namschiken spritesheet_9: -5457269214069766662
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
