@@ -40,11 +40,13 @@ public class LaneSlot : MonoBehaviour
                 currentChicken.Shift();
             else
                 currentChicken.Shooting = true;
+            
+            currentChicken.Dropping = false;
         }
         else
         {
             currentChicken.Shooting = false;
-            currentChicken.ApplyPassive(neighbourSlot.currentChicken);
+            currentChicken.Dropping = true;
         }
         
         currentChicken.HealthModule.OnDeath.Enlist(CheckDeath);
@@ -64,11 +66,6 @@ public class LaneSlot : MonoBehaviour
 
     public void ShiftChicken()
     {
-        if (isBackSlot)
-        {
-            currentChicken.RemovePassive(neighbourSlot.currentChicken);
-        }
-        
         StartCoroutine(MoveChicken());
     }
 

@@ -14,7 +14,7 @@ public class Signal : ISignal
     
     public void Fire()
     {
-        callback.Invoke();
+        callback?.Invoke();
     }
     
     public void Enlist(Action callback)

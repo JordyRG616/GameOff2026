@@ -14,7 +14,7 @@ TagManager:
   - UI
   - Enemy
   - Slot
-  - 
+  - Drop
   - 
   - 
   - 
@@ -39,8 +39,14 @@ TagManager:
   - 
   - 
   m_SortingLayers:
+  - name: Background
+    uniqueID: 3225953083
+    locked: 0
   - name: Default
     uniqueID: 0
+    locked: 0
+  - name: Drop
+    uniqueID: 3473601583
     locked: 0
   m_RenderingLayers:
   - Default

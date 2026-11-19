@@ -1,8 +1,10 @@
 using System;
 using System.Collections;
+using System.Collections.Generic;
 using Sirenix.OdinInspector;
 using UnityEngine;
 using UnityEngine.Events;
+using Random = UnityEngine.Random;
 
 public class Chicken : SerializedMonoBehaviour
 {
@@ -13,20 +15,24 @@ public class Chicken : SerializedMonoBehaviour
     [SerializeField] private ParticleSystem mainWeapon;
     [SerializeField] private ParticleSystem shiftWeapon;
     [SerializeField] private HealthModule healthModule;
+    [SerializeField] private SpriteRenderer spriteRenderer;
     [Space]
-    [SerializeField] private PassiveEffect passiveEffectTemplate;
-    [Space] 
-    [SerializeField] private UnityEvent AoEActivationEvent;
-    [SerializeField] private UnityEvent AoEDeactivationEvent;
+    [SerializeField] private float timeToDrop;
+    [SerializeField] private EggDrop eggDrop;
+    [SerializeField] private List<ConsumableDrop> consumableDrops;
 
+    private UIManager uiManager;
     
     private float cooldownTimer;
     private float regenTimer;
+    private float dropTimer;
+
+    private int dropCounter;
+    
     private bool regenActive = false;
     private bool _shooting = false;
-    private SpriteRenderer spriteRenderer;
+    private bool _dropping = false;
 
-    private PassiveEffect currentPassiveEffect;
     
     public HealthModule HealthModule => healthModule;
     public ChickenParameters Parameters => parameters;
@@ -36,21 +42,29 @@ public class Chicken : SerializedMonoBehaviour
         get => _shooting;
         set
         {
-            _shooting = value;
             cooldownTimer = 0;
+            _shooting = value;
+        }
+    }
+
+    public bool Dropping
+    {
+        get => _dropping;
+        set
+        {
+            dropTimer = 0;
+            _dropping = value;
         }
     }
 
 
     protected virtual void Start()
     {
-        spriteRenderer = GetComponent<SpriteRenderer>();
+        uiManager = FractaManager.GetManager<UIManager>();
         
         healthModule.Initialize(parameters.maxHealth);
         healthModule.OnDeath.Enlist(Deactivate);
         healthModule.OnDamageTaken.Enlist(DoDamageFeedback);
-
-        currentPassiveEffect = passiveEffectTemplate.Clone();
     }
 
     private void DoDamageFeedback(HealthStatus status)
@@ -72,6 +86,8 @@ public class Chicken : SerializedMonoBehaviour
         ManageRegen();
 
         ManageShooting();
+
+        ManageDrop();
     }
 
     private void ManageRegen()
@@ -110,6 +126,42 @@ public class Chicken : SerializedMonoBehaviour
         }
     }
 
+    private void ManageDrop()
+    {
+        if(!Dropping)
+            return;
+        
+        dropTimer += Time.deltaTime;
+
+        if (dropTimer >= timeToDrop)
+        {
+            Drop();
+            dropTimer = 0;
+            dropCounter++;
+        }
+    }
+
+    private void Drop()
+    {
+        var droppedConsumable = false;
+        
+        foreach (var item in consumableDrops)
+        {
+            if (dropCounter > 0 && dropCounter % item.cooldown == 0)
+            {
+                droppedConsumable = true;
+                uiManager.CreateConsumable(item.data);
+            }
+        }
+        
+        if (droppedConsumable)
+            return;
+        
+        var egg = Instantiate(eggDrop);
+        Vector3 rdmPos = Random.insideUnitCircle.normalized;
+        egg.transform.position = rdmPos + transform.position;
+    }
+
     protected virtual void Fire()
     {
         mainWeapon.Play();
@@ -118,16 +170,6 @@ public class Chicken : SerializedMonoBehaviour
     public virtual void Shift()
     {
         StartCoroutine(DoShiftEffect());
-    }
-
-    public void ApplyPassive(Chicken targetChicken)
-    {
-        currentPassiveEffect?.ApplyToChicken(targetChicken);
-    }
-
-    public void RemovePassive(Chicken targetChicken)
-    {
-        currentPassiveEffect?.RemoveFromChicken(targetChicken);
     }
 
     private IEnumerator DoShiftEffect()
@@ -144,14 +186,6 @@ public class Chicken : SerializedMonoBehaviour
     {
         healthModule.Health -= damage;
     }
-
-    public void SetAoEActive(bool active)
-    {
-        if(active)
-            AoEActivationEvent?.Invoke();
-        else
-            AoEDeactivationEvent?.Invoke();
-    }
 }
 
 [Serializable]
@@ -162,4 +196,11 @@ public class ChickenParameters
     public float damage;
     public float cooldown;
     public float shiftDuration;
+}
+
+[Serializable]
+public class ConsumableDrop
+{
+    public int cooldown;
+    public ConsumableData data;
 }
