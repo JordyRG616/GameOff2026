@@ -47,6 +47,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EggDrop
   value: 1
+  lifetime: 1
 --- !u!58 &1347154831126233831
 CircleCollider2D:
   m_ObjectHideFlags: 0

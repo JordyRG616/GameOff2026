@@ -1,16 +1,19 @@
 using System;
 using System.Collections;
 using UnityEngine;
+using UnityEngine.EventSystems;
 
-public class LaneSlot : MonoBehaviour
+public class LaneSlot : MonoBehaviour, IPointerClickHandler
 {
     public Signal OnShiftDone = new Signal();
     public Signal<Chicken> OnChickenChanged = new();
     
     [SerializeField] private bool isBackSlot = false;
     [SerializeField] private LaneSlot neighbourSlot = null;
-    
+
+    private bool targeting;
     private Chicken currentChicken;
+    private ConsumableManager consumableManager;
 
     public bool HasLivingChicken => currentChicken != null && currentChicken.HealthModule.Health > 0;
     public Chicken Chicken => currentChicken;
@@ -21,6 +24,23 @@ public class LaneSlot : MonoBehaviour
         var chicken = GetComponentInChildren<Chicken>();
         
         ReceiveChicken(chicken, false);
+    }
+
+    private void Start()
+    {
+        consumableManager = FractaManager.GetManager<ConsumableManager>();
+        consumableManager.WaitingForChickenTarget.Enlist(ActivateTargeting);
+        consumableManager.OnConsumableResultDone.Delist(DeactivateTargeting);
+    }
+
+    private void ActivateTargeting()
+    {
+        targeting = true;
+    }
+
+    private void DeactivateTargeting(bool _)
+    {
+        targeting = false;
     }
 
     public void ReceiveChicken(Chicken chicken, bool doShift = true)
@@ -88,5 +108,13 @@ public class LaneSlot : MonoBehaviour
 
         yield return null;
         OnShiftDone.Fire();
+    }
+
+    public void OnPointerClick(PointerEventData eventData)
+    {
+        if (targeting)
+        {
+            consumableManager.ChickenTarget = currentChicken;
+        }
     }
 }

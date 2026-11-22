@@ -14830,7 +14830,7 @@ MonoBehaviour:
   eggDrop: {fileID: 7849634867574789211, guid: 094c537e76cd2654d811e819797d308c, type: 3}
   consumableDrops:
   - cooldown: 3
-    data: {fileID: 0}
+    data: {fileID: 11400000, guid: e49d258838d8a6b4cb472e46dbbcaeb8, type: 2}
 --- !u!114 &-2027783421185371195
 MonoBehaviour:
   m_ObjectHideFlags: 0

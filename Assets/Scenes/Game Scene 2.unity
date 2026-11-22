@@ -295,7 +295,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 2.32}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 47.400024, y: -34.799988}
+  m_AnchoredPosition: {x: 47.399902, y: -34.80005}
   m_SizeDelta: {x: 145, y: 83.95996}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &11163671
@@ -1504,6 +1504,7 @@ Transform:
   - {fileID: 258803010}
   - {fileID: 611294158}
   - {fileID: 123590846}
+  - {fileID: 268440131}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &123590845
@@ -2290,6 +2291,52 @@ MonoBehaviour:
   - {fileID: 285029451}
   - {fileID: 620376862}
   - {fileID: 1176608533}
+--- !u!1 &268440130
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 268440131}
+  - component: {fileID: 268440132}
+  m_Layer: 0
+  m_Name: Consumable Manager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &268440131
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 268440130}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 954.647, y: 567.1948, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 123417434}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &268440132
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 268440130}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7084335b9a481fb4a9a8b7503df1d751, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ConsumableManager
+  ChickenTarget: {fileID: 0}
+  MaxConsumables: 5
 --- !u!1 &268789093
 GameObject:
   m_ObjectHideFlags: 0
@@ -55931,7 +55978,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.7014375, y: 0.9128889}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 1.5999756, y: 6.600006}
+  m_AnchoredPosition: {x: 1.5999756, y: 6.5999756}
   m_SizeDelta: {x: -32.599976, y: -44.20999}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1175662697
@@ -68768,7 +68815,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.EventSystems.Physics2DRaycaster
   m_EventMask:
     serializedVersion: 2
-    m_Bits: 256
+    m_Bits: 384
   m_MaxRayIntersections: 0
 --- !u!1 &1494370864
 GameObject:
@@ -69960,7 +70007,7 @@ MonoBehaviour:
     m_Top: 0
     m_Bottom: 0
   m_ChildAlignment: 0
-  m_Spacing: 35.59
+  m_Spacing: 5.8
   m_ChildForceExpandWidth: 0
   m_ChildForceExpandHeight: 0
   m_ChildControlWidth: 0
