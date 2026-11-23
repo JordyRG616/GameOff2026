@@ -55,6 +55,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8e971d30b67d04e4c910eabe35b06dc4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ConsumableCard
+  icon: {fileID: 5227785597959903086}
+  nameText: {fileID: 4331305440130978439}
+  cost: {fileID: 5282474224258639290}
 --- !u!1 &1505215176696368478
 GameObject:
   m_ObjectHideFlags: 0

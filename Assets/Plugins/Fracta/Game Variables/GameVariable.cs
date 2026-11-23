@@ -43,14 +43,14 @@ public static class GameVariables
         return variable.AsString;
     }
 
-    public static void SubscribeToVariableChanged(string name, Action callback)
+    public static async void SubscribeToVariableChanged(string name, Action callback)
     {
-        var variable = variables.Find(x => x.Name == name);
+        IGameVariable variable = null;
 
-        if (variable == null)
+        while (variable == null)
         {
-            Debug.Log("No variable found with name: " + name);
-            return;
+            variable = variables.Find(x => x.Name == name);
+            await Awaitable.NextFrameAsync();
         }
         
         variable.OnValueChangedVoid += callback;

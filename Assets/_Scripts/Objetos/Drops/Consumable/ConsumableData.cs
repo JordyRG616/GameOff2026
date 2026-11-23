@@ -4,11 +4,13 @@ using UnityEngine;
 [CreateAssetMenu(fileName = "Consumable Data", menuName = "ScriptableObjects/Consumable Data")]
 public class ConsumableData : ScriptableObject
 {
+    public Sprite icon;
     public ConsumableType consumableType;
     public ConsumableTarget target;
     public int cost;
     public float percentage;
     public float duration;
+    public Bomb bomb;
 
 
     public void ApplyToChicken(Chicken chicken)
@@ -25,9 +27,6 @@ public class ConsumableData : ScriptableObject
                 chicken.StartCoroutine(ApplyBurn(chicken));
                 break;
             case ConsumableType.SwitchCharacter:
-                break;
-            case ConsumableType.Bomb:
-                DropBomb();
                 break;
         }
     }
@@ -52,11 +51,17 @@ public class ConsumableData : ScriptableObject
 
     private IEnumerator ApplyBurn(Chicken chicken)
     {
+        var time = chicken.Parameters.damage / 2;
+        chicken.Parameters.burnDuration += time;
+        
         yield return new WaitForSeconds(duration);
+
+        chicken.Parameters.burnDuration -= time;
     }
 
-    private void DropBomb()
+    public void DropBomb()
     {
+        Instantiate(bomb, Vector3.zero, Quaternion.identity);
     }
 }
 

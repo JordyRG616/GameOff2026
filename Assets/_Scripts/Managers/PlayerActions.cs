@@ -93,45 +93,27 @@ public partial class @PlayerActions: IInputActionCollection2, IDisposable
             ""id"": ""75a7dc40-fd74-4f65-9774-574f40edb3b6"",
             ""actions"": [
                 {
-                    ""name"": ""LaneOne"",
+                    ""name"": ""ShiftLane"",
                     ""type"": ""Button"",
-                    ""id"": ""b93f2e97-93a4-4ff8-b6c6-54b6580b6352"",
+                    ""id"": ""b763b09f-956c-4bb5-ac4a-68df59f28fb1"",
                     ""expectedControlType"": """",
                     ""processors"": """",
                     ""interactions"": """",
                     ""initialStateCheck"": false
                 },
                 {
-                    ""name"": ""LaneTwo"",
+                    ""name"": ""CancelAction"",
                     ""type"": ""Button"",
-                    ""id"": ""8755c1e0-833f-4e6d-917d-b1a6f4c929c8"",
+                    ""id"": ""3ea42f30-9d2d-4945-8812-a6d3bca2f0bf"",
                     ""expectedControlType"": """",
                     ""processors"": """",
                     ""interactions"": """",
                     ""initialStateCheck"": false
                 },
                 {
-                    ""name"": ""LaneThree"",
+                    ""name"": ""ConfirmAction"",
                     ""type"": ""Button"",
-                    ""id"": ""99a99708-4ede-41cb-a5b9-ff2458d777b4"",
-                    ""expectedControlType"": """",
-                    ""processors"": """",
-                    ""interactions"": """",
-                    ""initialStateCheck"": false
-                },
-                {
-                    ""name"": ""LaneFour"",
-                    ""type"": ""Button"",
-                    ""id"": ""55dc4075-6056-4da9-908d-87a7706767e9"",
-                    ""expectedControlType"": """",
-                    ""processors"": """",
-                    ""interactions"": """",
-                    ""initialStateCheck"": false
-                },
-                {
-                    ""name"": ""LaneFive"",
-                    ""type"": ""Button"",
-                    ""id"": ""7e2711ba-0bb4-49da-b25d-029b89332dc1"",
+                    ""id"": ""0bfc4163-1ed8-4041-9cba-61fa3818cfd8"",
                     ""expectedControlType"": """",
                     ""processors"": """",
                     ""interactions"": """",
@@ -141,56 +123,78 @@ public partial class @PlayerActions: IInputActionCollection2, IDisposable
             ""bindings"": [
                 {
                     ""name"": """",
-                    ""id"": ""bf4f9ec0-b160-40c5-8735-393db3675b33"",
+                    ""id"": ""3eb7d49f-d252-4dcf-adac-954eafdb9913"",
                     ""path"": ""<Keyboard>/1"",
                     ""interactions"": """",
-                    ""processors"": """",
+                    ""processors"": ""Scale(factor=0)"",
                     ""groups"": """",
-                    ""action"": ""LaneOne"",
+                    ""action"": ""ShiftLane"",
                     ""isComposite"": false,
                     ""isPartOfComposite"": false
                 },
                 {
                     ""name"": """",
-                    ""id"": ""5f62d0ef-4aef-43a8-b7b4-79558213d707"",
+                    ""id"": ""7e3bb88b-1ac6-4851-a811-d0454848e8ac"",
                     ""path"": ""<Keyboard>/2"",
                     ""interactions"": """",
-                    ""processors"": """",
+                    ""processors"": ""Scale"",
                     ""groups"": """",
-                    ""action"": ""LaneTwo"",
+                    ""action"": ""ShiftLane"",
                     ""isComposite"": false,
                     ""isPartOfComposite"": false
                 },
                 {
                     ""name"": """",
-                    ""id"": ""0f759158-6c3e-4b5a-af1d-56e38f55036a"",
+                    ""id"": ""2a2d6244-06a6-4cac-a7c1-1fe9297b1f2f"",
                     ""path"": ""<Keyboard>/3"",
                     ""interactions"": """",
-                    ""processors"": """",
+                    ""processors"": ""Scale(factor=2)"",
                     ""groups"": """",
-                    ""action"": ""LaneThree"",
+                    ""action"": ""ShiftLane"",
                     ""isComposite"": false,
                     ""isPartOfComposite"": false
                 },
                 {
                     ""name"": """",
-                    ""id"": ""28b3dfaf-958b-4bd5-bc03-769e76655f70"",
+                    ""id"": ""1411ac7b-7bec-474d-8804-27878d8f1e61"",
                     ""path"": ""<Keyboard>/4"",
                     ""interactions"": """",
-                    ""processors"": """",
+                    ""processors"": ""Scale(factor=3)"",
                     ""groups"": """",
-                    ""action"": ""LaneFour"",
+                    ""action"": ""ShiftLane"",
                     ""isComposite"": false,
                     ""isPartOfComposite"": false
                 },
                 {
                     ""name"": """",
-                    ""id"": ""5630b263-3082-4a56-99d2-97de970a68c4"",
+                    ""id"": ""97f800cd-3ada-45c9-a237-bc249afc2710"",
                     ""path"": ""<Keyboard>/5"",
+                    ""interactions"": """",
+                    ""processors"": ""Scale(factor=4)"",
+                    ""groups"": """",
+                    ""action"": ""ShiftLane"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""99b4fe6f-4a09-4712-bb2c-ac50395cca9d"",
+                    ""path"": ""<Mouse>/rightButton"",
                     ""interactions"": """",
                     ""processors"": """",
                     ""groups"": """",
-                    ""action"": ""LaneFive"",
+                    ""action"": ""CancelAction"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""91113284-3019-4753-83ac-db307093814c"",
+                    ""path"": ""<Mouse>/leftButton"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""ConfirmAction"",
                     ""isComposite"": false,
                     ""isPartOfComposite"": false
                 }
@@ -201,11 +205,9 @@ public partial class @PlayerActions: IInputActionCollection2, IDisposable
 }");
         // Board
         m_Board = asset.FindActionMap("Board", throwIfNotFound: true);
-        m_Board_LaneOne = m_Board.FindAction("LaneOne", throwIfNotFound: true);
-        m_Board_LaneTwo = m_Board.FindAction("LaneTwo", throwIfNotFound: true);
-        m_Board_LaneThree = m_Board.FindAction("LaneThree", throwIfNotFound: true);
-        m_Board_LaneFour = m_Board.FindAction("LaneFour", throwIfNotFound: true);
-        m_Board_LaneFive = m_Board.FindAction("LaneFive", throwIfNotFound: true);
+        m_Board_ShiftLane = m_Board.FindAction("ShiftLane", throwIfNotFound: true);
+        m_Board_CancelAction = m_Board.FindAction("CancelAction", throwIfNotFound: true);
+        m_Board_ConfirmAction = m_Board.FindAction("ConfirmAction", throwIfNotFound: true);
     }
 
     ~@PlayerActions()
@@ -286,11 +288,9 @@ public partial class @PlayerActions: IInputActionCollection2, IDisposable
     // Board
     private readonly InputActionMap m_Board;
     private List<IBoardActions> m_BoardActionsCallbackInterfaces = new List<IBoardActions>();
-    private readonly InputAction m_Board_LaneOne;
-    private readonly InputAction m_Board_LaneTwo;
-    private readonly InputAction m_Board_LaneThree;
-    private readonly InputAction m_Board_LaneFour;
-    private readonly InputAction m_Board_LaneFive;
+    private readonly InputAction m_Board_ShiftLane;
+    private readonly InputAction m_Board_CancelAction;
+    private readonly InputAction m_Board_ConfirmAction;
     /// <summary>
     /// Provides access to input actions defined in input action map "Board".
     /// </summary>
@@ -303,25 +303,17 @@ public partial class @PlayerActions: IInputActionCollection2, IDisposable
         /// </summary>
         public BoardActions(@PlayerActions wrapper) { m_Wrapper = wrapper; }
         /// <summary>
-        /// Provides access to the underlying input action "Board/LaneOne".
+        /// Provides access to the underlying input action "Board/ShiftLane".
         /// </summary>
-        public InputAction @LaneOne => m_Wrapper.m_Board_LaneOne;
+        public InputAction @ShiftLane => m_Wrapper.m_Board_ShiftLane;
         /// <summary>
-        /// Provides access to the underlying input action "Board/LaneTwo".
+        /// Provides access to the underlying input action "Board/CancelAction".
         /// </summary>
-        public InputAction @LaneTwo => m_Wrapper.m_Board_LaneTwo;
+        public InputAction @CancelAction => m_Wrapper.m_Board_CancelAction;
         /// <summary>
-        /// Provides access to the underlying input action "Board/LaneThree".
+        /// Provides access to the underlying input action "Board/ConfirmAction".
         /// </summary>
-        public InputAction @LaneThree => m_Wrapper.m_Board_LaneThree;
-        /// <summary>
-        /// Provides access to the underlying input action "Board/LaneFour".
-        /// </summary>
-        public InputAction @LaneFour => m_Wrapper.m_Board_LaneFour;
-        /// <summary>
-        /// Provides access to the underlying input action "Board/LaneFive".
-        /// </summary>
-        public InputAction @LaneFive => m_Wrapper.m_Board_LaneFive;
+        public InputAction @ConfirmAction => m_Wrapper.m_Board_ConfirmAction;
         /// <summary>
         /// Provides access to the underlying input action map instance.
         /// </summary>
@@ -348,21 +340,15 @@ public partial class @PlayerActions: IInputActionCollection2, IDisposable
         {
             if (instance == null || m_Wrapper.m_BoardActionsCallbackInterfaces.Contains(instance)) return;
             m_Wrapper.m_BoardActionsCallbackInterfaces.Add(instance);
-            @LaneOne.started += instance.OnLaneOne;
-            @LaneOne.performed += instance.OnLaneOne;
-            @LaneOne.canceled += instance.OnLaneOne;
-            @LaneTwo.started += instance.OnLaneTwo;
-            @LaneTwo.performed += instance.OnLaneTwo;
-            @LaneTwo.canceled += instance.OnLaneTwo;
-            @LaneThree.started += instance.OnLaneThree;
-            @LaneThree.performed += instance.OnLaneThree;
-            @LaneThree.canceled += instance.OnLaneThree;
-            @LaneFour.started += instance.OnLaneFour;
-            @LaneFour.performed += instance.OnLaneFour;
-            @LaneFour.canceled += instance.OnLaneFour;
-            @LaneFive.started += instance.OnLaneFive;
-            @LaneFive.performed += instance.OnLaneFive;
-            @LaneFive.canceled += instance.OnLaneFive;
+            @ShiftLane.started += instance.OnShiftLane;
+            @ShiftLane.performed += instance.OnShiftLane;
+            @ShiftLane.canceled += instance.OnShiftLane;
+            @CancelAction.started += instance.OnCancelAction;
+            @CancelAction.performed += instance.OnCancelAction;
+            @CancelAction.canceled += instance.OnCancelAction;
+            @ConfirmAction.started += instance.OnConfirmAction;
+            @ConfirmAction.performed += instance.OnConfirmAction;
+            @ConfirmAction.canceled += instance.OnConfirmAction;
         }
 
         /// <summary>
@@ -374,21 +360,15 @@ public partial class @PlayerActions: IInputActionCollection2, IDisposable
         /// <seealso cref="BoardActions" />
         private void UnregisterCallbacks(IBoardActions instance)
         {
-            @LaneOne.started -= instance.OnLaneOne;
-            @LaneOne.performed -= instance.OnLaneOne;
-            @LaneOne.canceled -= instance.OnLaneOne;
-            @LaneTwo.started -= instance.OnLaneTwo;
-            @LaneTwo.performed -= instance.OnLaneTwo;
-            @LaneTwo.canceled -= instance.OnLaneTwo;
-            @LaneThree.started -= instance.OnLaneThree;
-            @LaneThree.performed -= instance.OnLaneThree;
-            @LaneThree.canceled -= instance.OnLaneThree;
-            @LaneFour.started -= instance.OnLaneFour;
-            @LaneFour.performed -= instance.OnLaneFour;
-            @LaneFour.canceled -= instance.OnLaneFour;
-            @LaneFive.started -= instance.OnLaneFive;
-            @LaneFive.performed -= instance.OnLaneFive;
-            @LaneFive.canceled -= instance.OnLaneFive;
+            @ShiftLane.started -= instance.OnShiftLane;
+            @ShiftLane.performed -= instance.OnShiftLane;
+            @ShiftLane.canceled -= instance.OnShiftLane;
+            @CancelAction.started -= instance.OnCancelAction;
+            @CancelAction.performed -= instance.OnCancelAction;
+            @CancelAction.canceled -= instance.OnCancelAction;
+            @ConfirmAction.started -= instance.OnConfirmAction;
+            @ConfirmAction.performed -= instance.OnConfirmAction;
+            @ConfirmAction.canceled -= instance.OnConfirmAction;
         }
 
         /// <summary>
@@ -430,39 +410,25 @@ public partial class @PlayerActions: IInputActionCollection2, IDisposable
     public interface IBoardActions
     {
         /// <summary>
-        /// Method invoked when associated input action "LaneOne" is either <see cref="UnityEngine.InputSystem.InputAction.started" />, <see cref="UnityEngine.InputSystem.InputAction.performed" /> or <see cref="UnityEngine.InputSystem.InputAction.canceled" />.
+        /// Method invoked when associated input action "ShiftLane" is either <see cref="UnityEngine.InputSystem.InputAction.started" />, <see cref="UnityEngine.InputSystem.InputAction.performed" /> or <see cref="UnityEngine.InputSystem.InputAction.canceled" />.
         /// </summary>
         /// <seealso cref="UnityEngine.InputSystem.InputAction.started" />
         /// <seealso cref="UnityEngine.InputSystem.InputAction.performed" />
         /// <seealso cref="UnityEngine.InputSystem.InputAction.canceled" />
-        void OnLaneOne(InputAction.CallbackContext context);
+        void OnShiftLane(InputAction.CallbackContext context);
         /// <summary>
-        /// Method invoked when associated input action "LaneTwo" is either <see cref="UnityEngine.InputSystem.InputAction.started" />, <see cref="UnityEngine.InputSystem.InputAction.performed" /> or <see cref="UnityEngine.InputSystem.InputAction.canceled" />.
+        /// Method invoked when associated input action "CancelAction" is either <see cref="UnityEngine.InputSystem.InputAction.started" />, <see cref="UnityEngine.InputSystem.InputAction.performed" /> or <see cref="UnityEngine.InputSystem.InputAction.canceled" />.
         /// </summary>
         /// <seealso cref="UnityEngine.InputSystem.InputAction.started" />
         /// <seealso cref="UnityEngine.InputSystem.InputAction.performed" />
         /// <seealso cref="UnityEngine.InputSystem.InputAction.canceled" />
-        void OnLaneTwo(InputAction.CallbackContext context);
+        void OnCancelAction(InputAction.CallbackContext context);
         /// <summary>
-        /// Method invoked when associated input action "LaneThree" is either <see cref="UnityEngine.InputSystem.InputAction.started" />, <see cref="UnityEngine.InputSystem.InputAction.performed" /> or <see cref="UnityEngine.InputSystem.InputAction.canceled" />.
+        /// Method invoked when associated input action "ConfirmAction" is either <see cref="UnityEngine.InputSystem.InputAction.started" />, <see cref="UnityEngine.InputSystem.InputAction.performed" /> or <see cref="UnityEngine.InputSystem.InputAction.canceled" />.
         /// </summary>
         /// <seealso cref="UnityEngine.InputSystem.InputAction.started" />
         /// <seealso cref="UnityEngine.InputSystem.InputAction.performed" />
         /// <seealso cref="UnityEngine.InputSystem.InputAction.canceled" />
-        void OnLaneThree(InputAction.CallbackContext context);
-        /// <summary>
-        /// Method invoked when associated input action "LaneFour" is either <see cref="UnityEngine.InputSystem.InputAction.started" />, <see cref="UnityEngine.InputSystem.InputAction.performed" /> or <see cref="UnityEngine.InputSystem.InputAction.canceled" />.
-        /// </summary>
-        /// <seealso cref="UnityEngine.InputSystem.InputAction.started" />
-        /// <seealso cref="UnityEngine.InputSystem.InputAction.performed" />
-        /// <seealso cref="UnityEngine.InputSystem.InputAction.canceled" />
-        void OnLaneFour(InputAction.CallbackContext context);
-        /// <summary>
-        /// Method invoked when associated input action "LaneFive" is either <see cref="UnityEngine.InputSystem.InputAction.started" />, <see cref="UnityEngine.InputSystem.InputAction.performed" /> or <see cref="UnityEngine.InputSystem.InputAction.canceled" />.
-        /// </summary>
-        /// <seealso cref="UnityEngine.InputSystem.InputAction.started" />
-        /// <seealso cref="UnityEngine.InputSystem.InputAction.performed" />
-        /// <seealso cref="UnityEngine.InputSystem.InputAction.canceled" />
-        void OnLaneFive(InputAction.CallbackContext context);
+        void OnConfirmAction(InputAction.CallbackContext context);
     }
 }

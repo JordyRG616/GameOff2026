@@ -4,53 +4,50 @@ using UnityEngine.InputSystem;
 
 public class InputManager : FractaManager
 {
-    [SerializeField] private SignalRack inputSignalRack;
-
-    private PlayerActions actions;
+    public Signal<int> OnLaneShift = new();
+    public Signal OnActionConfirmed = new();
+    public Signal OnActionCancelled = new();
     
-    private InputAction laneOneShift;
-    private InputAction laneTwoShift;
-    private InputAction laneThreeShift;
-    private InputAction laneFourShift;
-    private InputAction laneFiveShift;
+    private PlayerActions actions;
 
+    private InputAction laneShift;
+    private InputAction confirmAction;
+    private InputAction cancelAction;
 
+    
     protected override void Awake()
     {
         base.Awake();
 
         actions = new PlayerActions();
 
-        InitializeShift();
-        EnlistToSignalRack();
+        laneShift = actions.Board.ShiftLane;
+        laneShift.Enable();
+        laneShift.performed += FireLaneShift;
+
+        confirmAction = actions.Board.ConfirmAction;
+        confirmAction.Enable();
+        confirmAction.performed += FireConfirm;
+        
+        cancelAction = actions.Board.CancelAction;
+        cancelAction.Enable();
+        cancelAction.performed += FireCancel;
     }
 
-    private void InitializeShift()
+    private void FireConfirm(InputAction.CallbackContext obj)
     {
-        laneOneShift = actions.Board.LaneOne;
-        laneOneShift.Enable();
-        
-        laneTwoShift = actions.Board.LaneTwo;
-        laneTwoShift.Enable();
-        
-        laneThreeShift = actions.Board.LaneThree;
-        laneThreeShift.Enable();
-        
-        laneFourShift = actions.Board.LaneFour;
-        laneFourShift.Enable();
-        
-        laneFiveShift = actions.Board.LaneFive;
-        laneFiveShift.Enable();
+        OnActionConfirmed.Fire();
     }
 
-    private void EnlistToSignalRack()
+    private void FireCancel(InputAction.CallbackContext _)
     {
-        var shiftSignal = inputSignalRack.AddSignal<int>("ShiftLane");
+        OnActionCancelled.Fire();
+    }
+
+    private void FireLaneShift(InputAction.CallbackContext context)
+    {
+        var index = Mathf.RoundToInt(context.ReadValue<float>());
         
-        laneOneShift.performed += _ => shiftSignal.Fire(0);
-        laneTwoShift.performed += _ => shiftSignal.Fire(1);
-        laneThreeShift.performed += _ => shiftSignal.Fire(2);
-        laneFourShift.performed += _ => shiftSignal.Fire(3);
-        laneFiveShift.performed += _ => shiftSignal.Fire(4);
+        OnLaneShift.Fire(index);
     }
 }

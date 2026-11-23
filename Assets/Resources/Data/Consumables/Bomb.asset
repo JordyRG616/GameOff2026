@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 478c73156088a6c4db1f2d1288a44a7b, type: 3}
+  m_Name: Bomb
+  m_EditorClassIdentifier: Assembly-CSharp::ConsumableData
+  consumableType: 4
+  target: 0
+  cost: 7
+  percentage: 0.5
+  duration: 5
+  bomb: {fileID: 7193770121521823293, guid: f51fc67bb83816044b33b1aa956ddd54, type: 3}

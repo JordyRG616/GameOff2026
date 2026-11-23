@@ -24587,9 +24587,11 @@ MonoBehaviour:
   shiftWeapon: {fileID: 8613068089646691707}
   healthModule: {fileID: -8690532778688741382}
   spriteRenderer: {fileID: 255029354536289432}
-  timeToDrop: 5
+  timeToDrop: 7
   eggDrop: {fileID: 7849634867574789211, guid: 094c537e76cd2654d811e819797d308c, type: 3}
-  consumableDrops: []
+  consumableDrops:
+  - cooldown: 5
+    data: {fileID: 11400000, guid: ba017a4ecb53b4d41b29afaae5e849b5, type: 2}
 --- !u!114 &-8690532778688741382
 MonoBehaviour:
   m_ObjectHideFlags: 0

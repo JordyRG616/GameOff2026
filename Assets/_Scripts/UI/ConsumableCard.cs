@@ -1,9 +1,15 @@
 using System;
+using TMPro;
 using UnityEngine;
 using UnityEngine.EventSystems;
+using UnityEngine.UI;
 
 public class ConsumableCard : MonoBehaviour, IPointerClickHandler
 {
+    [SerializeField] private Image icon;
+    [SerializeField] private TextMeshProUGUI nameText;
+    [SerializeField] private TextMeshProUGUI cost;
+    
     private ConsumableData data;
 
     private ConsumableManager consumableManager;
@@ -20,6 +26,10 @@ public class ConsumableCard : MonoBehaviour, IPointerClickHandler
     public void ReceiveData(ConsumableData data)
     {
         this.data = data;
+        
+        icon.sprite = data.icon;
+        nameText.text = data.name;
+        cost.text = data.cost.ToString();
     }
     
     public void OnPointerClick(PointerEventData eventData)
@@ -27,7 +37,6 @@ public class ConsumableCard : MonoBehaviour, IPointerClickHandler
         if (eggs.Value <= data.cost)
             return;
         
-        eggs.Value -= data.cost;
         consumableManager.InitiateConsumable(data);
         consumableManager.OnConsumableResultDone.Enlist(CheckResult);
     }
@@ -39,6 +48,7 @@ public class ConsumableCard : MonoBehaviour, IPointerClickHandler
         if (result)
         {
             gameObject.SetActive(false);
+            eggs.Value -= data.cost;
         }
     }
 }

@@ -34424,13 +34424,16 @@ MonoBehaviour:
     damage: 10
     cooldown: 5
     shiftDuration: 2
+    burnDuration: 0
   mainWeapon: {fileID: 2131645907504443871}
   shiftWeapon: {fileID: 6534486943270126819}
   healthModule: {fileID: 142337961656003569}
   spriteRenderer: {fileID: 3726272157779660572}
-  timeToDrop: 5
+  timeToDrop: 7
   eggDrop: {fileID: 7849634867574789211, guid: 094c537e76cd2654d811e819797d308c, type: 3}
-  consumableDrops: []
+  consumableDrops:
+  - cooldown: 4
+    data: {fileID: 11400000, guid: 6e4017bf222450447af1f000f7cc1e30, type: 2}
 --- !u!114 &142337961656003569
 MonoBehaviour:
   m_ObjectHideFlags: 0

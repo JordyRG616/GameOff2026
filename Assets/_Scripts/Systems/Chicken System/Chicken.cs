@@ -196,6 +196,7 @@ public class ChickenParameters
     public float damage;
     public float cooldown;
     public float shiftDuration;
+    public float burnDuration;
 }
 
 [Serializable]

@@ -2026,6 +2026,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Lane
   frontSlot: {fileID: 1567022276}
   backSlot: {fileID: 1820448905}
+  shiftCooldown: 5
 --- !u!1 &244019098
 GameObject:
   m_ObjectHideFlags: 0
@@ -2284,7 +2285,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7ad99dfc04a65164bb189d0ab3070d9c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BoardManager
-  inputSignalRack: {fileID: 11400000, guid: 4006c395fe8f64545b41fdad19af1dcf, type: 2}
   lanes:
   - {fileID: 239311222}
   - {fileID: 354941206}
@@ -2337,6 +2337,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ConsumableManager
   ChickenTarget: {fileID: 0}
   MaxConsumables: 5
+  usingConsumable: 0
 --- !u!1 &268789093
 GameObject:
   m_ObjectHideFlags: 0
@@ -2597,6 +2598,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Lane
   frontSlot: {fileID: 1081604883}
   backSlot: {fileID: 1977571778}
+  shiftCooldown: 5
 --- !u!1 &286094877
 GameObject:
   m_ObjectHideFlags: 0
@@ -12676,6 +12678,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Lane
   frontSlot: {fileID: 1786191908}
   backSlot: {fileID: 1701480349}
+  shiftCooldown: 5
 --- !u!1 &358576556
 GameObject:
   m_ObjectHideFlags: 0
@@ -30581,6 +30584,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Lane
   frontSlot: {fileID: 1378901321}
   backSlot: {fileID: 898634170}
+  shiftCooldown: 5
 --- !u!1 &622674230
 GameObject:
   m_ObjectHideFlags: 0
@@ -36518,7 +36522,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bfae0e588eb6d364a9c461b72ddd213f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InputManager
-  inputSignalRack: {fileID: 11400000, guid: 4006c395fe8f64545b41fdad19af1dcf, type: 2}
 --- !u!1 &779242808
 GameObject:
   m_ObjectHideFlags: 0
@@ -56050,6 +56053,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Lane
   frontSlot: {fileID: 612773621}
   backSlot: {fileID: 50239579}
+  shiftCooldown: 5
 --- !u!4 &1176608534
 Transform:
   m_ObjectHideFlags: 0

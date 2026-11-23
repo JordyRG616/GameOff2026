@@ -3,7 +3,7 @@ using UnityEngine;
 
 public class HealthModule : MonoBehaviour
 {
-    private static readonly float burnDamage = 1f;
+    private static readonly float burnDamage = .5f;
     
     public Signal<HealthStatus> OnDamageTaken = new();
     public Signal<GameObject> OnDeath = new();
@@ -12,6 +12,7 @@ public class HealthModule : MonoBehaviour
     [SerializeField] private bool autoInitialize;
     
     private float _health;
+    private int burnStacks;
     private float burnDuration;
     private float burnTimer;
 
@@ -65,6 +66,7 @@ public class HealthModule : MonoBehaviour
 
     public void ReceiveBurn(float burnDuration)
     {
+        burnStacks++;
         this.burnDuration += burnDuration;
     }
 
@@ -74,9 +76,12 @@ public class HealthModule : MonoBehaviour
         {
             burnDuration -= Time.deltaTime;
             burnTimer += Time.deltaTime;
-            
-            if(burnTimer >= 1)
-                Health -= burnDamage;
+
+            if (burnTimer >= 1)
+            {
+                Health -= burnDamage * burnStacks;
+                burnStacks--;
+            }
 
             if (burnDuration <= 0)
             {
