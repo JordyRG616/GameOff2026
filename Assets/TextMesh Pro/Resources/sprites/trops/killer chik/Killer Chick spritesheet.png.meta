@@ -130,12 +130,12 @@ TextureImporter:
       name: Killer Chick spritesheet_0
       rect:
         serializedVersion: 2
-        x: 317
-        y: 2095
-        width: 364
-        height: 398
+        x: 0
+        y: 2048
+        width: 1024
+        height: 1024
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -152,12 +152,12 @@ TextureImporter:
       name: Killer Chick spritesheet_1
       rect:
         serializedVersion: 2
-        x: 1338
-        y: 2100
-        width: 392
-        height: 468
+        x: 1024
+        y: 2048
+        width: 1024
+        height: 1024
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -174,12 +174,12 @@ TextureImporter:
       name: Killer Chick spritesheet_2
       rect:
         serializedVersion: 2
-        x: 2244
-        y: 2105
-        width: 580
-        height: 549
+        x: 2048
+        y: 2048
+        width: 1024
+        height: 1024
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -196,12 +196,12 @@ TextureImporter:
       name: Killer Chick spritesheet_3
       rect:
         serializedVersion: 2
-        x: 188
-        y: 1081
-        width: 588
-        height: 537
+        x: 0
+        y: 1024
+        width: 1024
+        height: 1024
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -218,12 +218,12 @@ TextureImporter:
       name: Killer Chick spritesheet_4
       rect:
         serializedVersion: 2
-        x: 1323
-        y: 1067
-        width: 442
-        height: 534
+        x: 1024
+        y: 1024
+        width: 1024
+        height: 1024
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -240,12 +240,12 @@ TextureImporter:
       name: Killer Chick spritesheet_5
       rect:
         serializedVersion: 2
-        x: 1825
-        y: 1186
-        width: 27
-        height: 16
+        x: 2048
+        y: 1024
+        width: 1024
+        height: 1024
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -262,12 +262,12 @@ TextureImporter:
       name: Killer Chick spritesheet_6
       rect:
         serializedVersion: 2
-        x: 2347
-        y: 1071
-        width: 442
-        height: 531
+        x: 0
+        y: 0
+        width: 1024
+        height: 1024
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -284,12 +284,12 @@ TextureImporter:
       name: Killer Chick spritesheet_7
       rect:
         serializedVersion: 2
-        x: 299
-        y: 47
-        width: 442
-        height: 528
+        x: 1024
+        y: 0
+        width: 1024
+        height: 1024
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -306,12 +306,12 @@ TextureImporter:
       name: Killer Chick spritesheet_8
       rect:
         serializedVersion: 2
-        x: 1345
-        y: 47
-        width: 400
-        height: 528
+        x: 2048
+        y: 0
+        width: 1024
+        height: 1024
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -324,33 +324,11 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
-    - serializedVersion: 2
-      name: Killer Chick spritesheet_9
-      rect:
-        serializedVersion: 2
-        x: 2369
-        y: 47
-        width: 384
-        height: 528
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: cd67c4217b9d639b0800000000000000
-      internalID: -5100650147641264420
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
     outline: []
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: b10126a3dff8533448ac006ad7bd049a
     internalID: 0
     vertices: []
     indices: 
@@ -358,7 +336,9 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":3.0,"y":3.0},"gridSpriteSize":{"x":1024.0,"y":1024.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
       Killer Chick spritesheet_0: -7290921821862165016
       Killer Chick spritesheet_1: -5284706191431272128
@@ -369,7 +349,6 @@ TextureImporter:
       Killer Chick spritesheet_6: 2830286954265881858
       Killer Chick spritesheet_7: -8505351690469028909
       Killer Chick spritesheet_8: -7114339522169889791
-      Killer Chick spritesheet_9: -5100650147641264420
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
