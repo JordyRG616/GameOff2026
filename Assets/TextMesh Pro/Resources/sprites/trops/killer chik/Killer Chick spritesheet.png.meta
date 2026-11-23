@@ -1,0 +1,377 @@
+fileFormatVersion: 2
+guid: 9bf54e53e9f8dde41b4b22e6e665a020
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7290921821862165016
+    second: Killer Chick spritesheet_0
+  - first:
+      213: -5284706191431272128
+    second: Killer Chick spritesheet_1
+  - first:
+      213: 50386514325907542
+    second: Killer Chick spritesheet_2
+  - first:
+      213: 4260399944516776989
+    second: Killer Chick spritesheet_3
+  - first:
+      213: -4141047380407414069
+    second: Killer Chick spritesheet_4
+  - first:
+      213: 781606968024132595
+    second: Killer Chick spritesheet_5
+  - first:
+      213: 2830286954265881858
+    second: Killer Chick spritesheet_6
+  - first:
+      213: -8505351690469028909
+    second: Killer Chick spritesheet_7
+  - first:
+      213: -7114339522169889791
+    second: Killer Chick spritesheet_8
+  - first:
+      213: -5100650147641264420
+    second: Killer Chick spritesheet_9
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Killer Chick spritesheet_0
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 2095
+        width: 364
+        height: 398
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e503c26b3171da90800000000000000
+      internalID: -7290921821862165016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Killer Chick spritesheet_1
+      rect:
+        serializedVersion: 2
+        x: 1338
+        y: 2100
+        width: 392
+        height: 468
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0497e6de7b3f8a6b0800000000000000
+      internalID: -5284706191431272128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Killer Chick spritesheet_2
+      rect:
+        serializedVersion: 2
+        x: 2244
+        y: 2105
+        width: 580
+        height: 549
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 658addf844203b000800000000000000
+      internalID: 50386514325907542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Killer Chick spritesheet_3
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 1081
+        width: 588
+        height: 537
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d14340e4d2bff1b30800000000000000
+      internalID: 4260399944516776989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Killer Chick spritesheet_4
+      rect:
+        serializedVersion: 2
+        x: 1323
+        y: 1067
+        width: 442
+        height: 534
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc211c4095b0886c0800000000000000
+      internalID: -4141047380407414069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Killer Chick spritesheet_5
+      rect:
+        serializedVersion: 2
+        x: 1825
+        y: 1186
+        width: 27
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fb6c037563d8da00800000000000000
+      internalID: 781606968024132595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Killer Chick spritesheet_6
+      rect:
+        serializedVersion: 2
+        x: 2347
+        y: 1071
+        width: 442
+        height: 531
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20da0794df2374720800000000000000
+      internalID: 2830286954265881858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Killer Chick spritesheet_7
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 47
+        width: 442
+        height: 528
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3db43d763bbe6f980800000000000000
+      internalID: -8505351690469028909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Killer Chick spritesheet_8
+      rect:
+        serializedVersion: 2
+        x: 1345
+        y: 47
+        width: 400
+        height: 528
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10c9a81e5e9c44d90800000000000000
+      internalID: -7114339522169889791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Killer Chick spritesheet_9
+      rect:
+        serializedVersion: 2
+        x: 2369
+        y: 47
+        width: 384
+        height: 528
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd67c4217b9d639b0800000000000000
+      internalID: -5100650147641264420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Killer Chick spritesheet_0: -7290921821862165016
+      Killer Chick spritesheet_1: -5284706191431272128
+      Killer Chick spritesheet_2: 50386514325907542
+      Killer Chick spritesheet_3: 4260399944516776989
+      Killer Chick spritesheet_4: -4141047380407414069
+      Killer Chick spritesheet_5: 781606968024132595
+      Killer Chick spritesheet_6: 2830286954265881858
+      Killer Chick spritesheet_7: -8505351690469028909
+      Killer Chick spritesheet_8: -7114339522169889791
+      Killer Chick spritesheet_9: -5100650147641264420
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
