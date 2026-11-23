@@ -12,6 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 478c73156088a6c4db1f2d1288a44a7b, type: 3}
   m_Name: Bomb
   m_EditorClassIdentifier: Assembly-CSharp::ConsumableData
+  icon: {fileID: 7428276439623605226, guid: 1c53c225163866e41851a7d06766825a, type: 3}
   consumableType: 4
   target: 0
   cost: 7

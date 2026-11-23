@@ -12,8 +12,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 478c73156088a6c4db1f2d1288a44a7b, type: 3}
   m_Name: Raise Fire Rate
   m_EditorClassIdentifier: Assembly-CSharp::ConsumableData
+  icon: {fileID: 5457714318762293495, guid: e97084672ee37b14d8f56ff8f1a5f19f, type: 3}
   consumableType: 1
   target: 0
   cost: 5
   percentage: 0.5
   duration: 5
+  bomb: {fileID: 0}

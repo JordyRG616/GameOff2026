@@ -12,8 +12,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 478c73156088a6c4db1f2d1288a44a7b, type: 3}
   m_Name: Raise Damage
   m_EditorClassIdentifier: Assembly-CSharp::ConsumableData
+  icon: {fileID: 619511485127141353, guid: a38b2dbcddef2a14da416e59b27f29a3, type: 3}
   consumableType: 0
   target: 0
   cost: 5
   percentage: 1
   duration: 5
+  bomb: {fileID: 0}
