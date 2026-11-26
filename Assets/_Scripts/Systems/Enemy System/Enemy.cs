@@ -6,6 +6,7 @@ public class Enemy : MonoBehaviour
 {
     [SerializeField] private HealthModule healthModule;
     [SerializeField] private ParticleSystem damageFeedback;
+    [SerializeField] private AudioPlayer audioPlayer;
     [Space]
     [SerializeField] private float speed = 1f;
     [SerializeField] private float damage = 5f;
@@ -56,6 +57,7 @@ public class Enemy : MonoBehaviour
     {
         healthModule.Health -= damage;
         damageFeedback.Play();
+        audioPlayer.Play();
     }
 
     private void OnCollisionEnter2D(Collision2D other)

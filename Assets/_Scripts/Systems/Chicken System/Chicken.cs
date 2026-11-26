@@ -16,6 +16,7 @@ public class Chicken : SerializedMonoBehaviour
     [SerializeField] private ParticleSystem shiftWeapon;
     [SerializeField] private HealthModule healthModule;
     [SerializeField] private SpriteRenderer spriteRenderer;
+    [SerializeField] private AudioPlayer audioPlayer;
     [Space]
     [SerializeField] private float timeToDrop;
     [SerializeField] private EggDrop eggDrop;
@@ -165,6 +166,7 @@ public class Chicken : SerializedMonoBehaviour
     protected virtual void Fire()
     {
         mainWeapon.Play();
+        audioPlayer?.Play();
     }
 
     public virtual void Shift()

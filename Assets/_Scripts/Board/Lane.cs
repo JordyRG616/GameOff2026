@@ -1,14 +1,19 @@
 using System;
 using System.Collections;
 using UnityEngine;
+using UnityEngine.UI;
 
 public class Lane : MonoBehaviour
 {
     [SerializeField] private LaneSlot frontSlot;
     [SerializeField] private LaneSlot backSlot;
     [SerializeField] private float shiftCooldown = 5;
+    [Space]
+    [SerializeField] private Image cooldownBar;
+    [SerializeField] private AudioPlayer audioPlayer;
 
     private bool shifting;
+    private float timer;
 
     private void Start()
     {
@@ -22,8 +27,6 @@ public class Lane : MonoBehaviour
         
         frontSlot.ReceiveChicken(backChicken);
         backSlot.ReceiveChicken(frontChicken);
-        
-        StartCoroutine(DoCooldown());
     }
 
     public void DoShift()
@@ -33,14 +36,24 @@ public class Lane : MonoBehaviour
         
         frontSlot.ShiftChicken();
         backSlot.ShiftChicken();
+        
+        audioPlayer.Play();
 
         shifting = true;
     }
 
-    private IEnumerator DoCooldown()
+    private void Update()
     {
-        yield return new WaitForSeconds(shiftCooldown);
+        if(!shifting)
+            return;
         
-        shifting = false;
+        timer += Time.deltaTime;
+        cooldownBar.fillAmount = 1 - timer / shiftCooldown;
+
+        if (timer >= shiftCooldown)
+        {
+            shifting = false;
+            timer = 0;
+        }
     }
 }
