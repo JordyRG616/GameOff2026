@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 364566ad6304f8d4ea89242639560bf4, type: 3}
+  m_Name: Psychic
+  m_EditorClassIdentifier: Assembly-CSharp::ChickenData
+  portrait: {fileID: -5457269214069766662, guid: b1665ba38f67c2749bda9fda2d948da2, type: 3}
+  prefab: {fileID: 6787401011643282151, guid: f4b3edd5f1d2f8a4f8876aec1139668a, type: 3}
+  baseDescription: 
+  shiftDescription: 
+  resourceDescription: 

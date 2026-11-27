@@ -10,9 +10,13 @@ public class LaneSlot : MonoBehaviour, IPointerClickHandler
     
     [SerializeField] private bool isBackSlot = false;
     [SerializeField] private LaneSlot neighbourSlot = null;
+    [Space]
+    [SerializeField] private ParticleSystem selectableVFX;
 
     private bool targeting;
+    private bool selectable;
     private Chicken currentChicken;
+    private RewardManager rewardManager;
     private ConsumableManager consumableManager;
 
     public bool HasLivingChicken => currentChicken != null && currentChicken.HealthModule.Health > 0;
@@ -23,7 +27,8 @@ public class LaneSlot : MonoBehaviour, IPointerClickHandler
     {
         var chicken = GetComponentInChildren<Chicken>();
         
-        ReceiveChicken(chicken, false);
+        if(chicken != null)
+            ReceiveChicken(chicken, false);
     }
 
     private void Start()
@@ -31,6 +36,26 @@ public class LaneSlot : MonoBehaviour, IPointerClickHandler
         consumableManager = FractaManager.GetManager<ConsumableManager>();
         consumableManager.WaitingForChickenTarget.Enlist(ActivateTargeting);
         consumableManager.OnConsumableResultDone.Delist(DeactivateTargeting);
+        
+        rewardManager = FractaManager.GetManager<RewardManager>();
+        
+        rewardManager.OnChickenSelected.Enlist(SetSelectable);
+        rewardManager.OnSelectionFinished.Enlist(SetUnselectable);
+    }
+
+    private void SetSelectable(ChickenData data)
+    {
+        if(currentChicken != null)
+            return;
+        
+        selectable = true;
+        selectableVFX.Play();
+    }
+
+    private void SetUnselectable()
+    {
+        selectable = false;
+        selectableVFX.Stop(true, ParticleSystemStopBehavior.StopEmittingAndClear);
     }
 
     private void ActivateTargeting()
@@ -115,6 +140,14 @@ public class LaneSlot : MonoBehaviour, IPointerClickHandler
         if (targeting)
         {
             consumableManager.ChickenTarget = currentChicken;
+        }
+
+        if (selectable)
+        {
+            var chicken = Instantiate(rewardManager.selectedChicken.prefab, transform.position, Quaternion.identity);
+            ReceiveChicken(chicken);
+
+            rewardManager.FinishChickenReward();
         }
     }
 }
