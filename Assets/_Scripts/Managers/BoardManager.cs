@@ -5,12 +5,35 @@ using UnityEngine;
 public class BoardManager : FractaManager
 {
     [SerializeField] private List<Lane> lanes;
-    
 
+    private EnemyManager enemyManager;
+    
+    
     private void Start()
     {
         var inputManager = GetManager<InputManager>();
         inputManager.OnLaneShift.Enlist(ShiftLane);
+
+        enemyManager = GetManager<EnemyManager>();
+        enemyManager.OnWaveEnded.Enlist(UnlockSecondLanes);
+        
+        lanes[0].Unlock();
+        lanes[1].Unlock();
+    }
+
+    private void UnlockSecondLanes()
+    {
+        lanes[2].Unlock();
+        lanes[3].Unlock();
+        
+        enemyManager.OnWaveEnded.Delist(UnlockSecondLanes);
+        enemyManager.OnWaveEnded.Enlist(UnlockLastLane);
+    }
+
+    private void UnlockLastLane()
+    {
+        lanes[4].Unlock();
+        enemyManager.OnWaveEnded.Delist(UnlockLastLane);
     }
 
     private void ShiftLane(int laneIndex)

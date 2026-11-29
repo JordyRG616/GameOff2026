@@ -14,7 +14,7 @@ public class Lane : MonoBehaviour
 
     private bool shifting;
     private float timer;
-
+    
     private void Start()
     {
         frontSlot.OnShiftDone.Enlist(FinishShift);
@@ -40,6 +40,12 @@ public class Lane : MonoBehaviour
         audioPlayer.Play();
 
         shifting = true;
+    }
+
+    public void Unlock()
+    {
+        frontSlot.Locked = false;
+        backSlot.Locked = false;
     }
 
     private void Update()

@@ -21,6 +21,7 @@ public class LaneSlot : MonoBehaviour, IPointerClickHandler
 
     public bool HasLivingChicken => currentChicken != null && currentChicken.HealthModule.Health > 0;
     public Chicken Chicken => currentChicken;
+    public bool Locked { get; set; } = true;
     
 
     private void Awake()
@@ -45,7 +46,7 @@ public class LaneSlot : MonoBehaviour, IPointerClickHandler
 
     private void SetSelectable(ChickenData data)
     {
-        if(currentChicken != null)
+        if(currentChicken != null || Locked)
             return;
         
         selectable = true;

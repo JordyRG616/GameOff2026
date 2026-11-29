@@ -22,7 +22,7 @@ public class EnemyManager : FractaManager
     private int spawnedEnemies = 0;
     private int waveEnemyCount = 0;
     private int killedEnemies = 0;
-    private int unlockedLanes = 0;
+    public int unlockedLanes = 0;
 
     private RewardManager rewardManager;
     private UIManager uiManager;
