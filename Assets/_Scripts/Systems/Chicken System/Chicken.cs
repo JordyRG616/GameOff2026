@@ -22,6 +22,7 @@ public class Chicken : SerializedMonoBehaviour
     [SerializeField] private EggDrop eggDrop;
     [SerializeField] private List<ConsumableDrop> consumableDrops;
 
+    private EnemyManager enemyManager;
     private UIManager uiManager;
     
     private float cooldownTimer;
@@ -62,6 +63,7 @@ public class Chicken : SerializedMonoBehaviour
     protected virtual void Start()
     {
         uiManager = FractaManager.GetManager<UIManager>();
+        enemyManager = FractaManager.GetManager<EnemyManager>();
         
         healthModule.Initialize(parameters.maxHealth);
         healthModule.OnDeath.Enlist(Deactivate);
@@ -115,7 +117,7 @@ public class Chicken : SerializedMonoBehaviour
 
     private void ManageShooting()
     {
-        if(!Shooting)
+        if(!Shooting || !enemyManager.OnWave)
             return;
         
         cooldownTimer += Time.deltaTime;

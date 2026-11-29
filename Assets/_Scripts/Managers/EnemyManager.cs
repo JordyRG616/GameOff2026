@@ -32,6 +32,7 @@ public class EnemyManager : FractaManager
     private Queue<Enemy> inactiveEnemies = new();
 
     public List<Enemy> activeEnemies => allEnemies.FindAll(x => x.isActiveAndEnabled);
+    public bool OnWave { get; private set; }
 
 
     private void Start()
@@ -56,6 +57,7 @@ public class EnemyManager : FractaManager
         batchIndex = 0;
         
         batches = currentWave.batches;
+        OnWave = true;
         
         StartNextBatch();
         StartCoroutine(SpawnEnemies());
@@ -199,6 +201,7 @@ public class EnemyManager : FractaManager
             {
                 DropWaveRewards();
                 OnWaveEnded.Fire();
+                OnWave = false;
             }
         }
     }

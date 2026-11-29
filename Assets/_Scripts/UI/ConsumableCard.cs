@@ -21,6 +21,16 @@ public class ConsumableCard : MonoBehaviour, IPointerClickHandler
         eggs = GameVariables.GetVariable<int>("Eggs");
    
         consumableManager = FractaManager.GetManager<ConsumableManager>();
+        var enemyManager = FractaManager.GetManager<EnemyManager>();
+        enemyManager.OnWaveEnded.Enlist(DestroySelf);
+    }
+
+    private void DestroySelf()
+    {
+        var enemyManager = FractaManager.GetManager<EnemyManager>();
+        enemyManager.OnWaveEnded.Enlist(DestroySelf);
+
+        Destroy(gameObject);
     }
 
     public void ReceiveData(ConsumableData data)
@@ -47,7 +57,7 @@ public class ConsumableCard : MonoBehaviour, IPointerClickHandler
 
         if (result)
         {
-            gameObject.SetActive(false);
+            DestroySelf();
             eggs.Value -= data.cost;
         }
     }

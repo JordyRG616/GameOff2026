@@ -10,6 +10,7 @@ public class Lane : MonoBehaviour
     [SerializeField] private float shiftCooldown = 5;
     [Space]
     [SerializeField] private Image cooldownBar;
+    [SerializeField] private GameObject overlay;
     [SerializeField] private AudioPlayer audioPlayer;
 
     private bool shifting;
@@ -46,6 +47,7 @@ public class Lane : MonoBehaviour
     {
         frontSlot.Locked = false;
         backSlot.Locked = false;
+        overlay.SetActive(false);
     }
 
     private void Update()

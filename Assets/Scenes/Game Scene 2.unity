@@ -1745,6 +1745,7 @@ MonoBehaviour:
   - -0.66
   - -2.35
   - -4
+  unlockedLanes: 0
 --- !u!1 &128383899
 GameObject:
   m_ObjectHideFlags: 0
@@ -2303,7 +2304,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!114 &228400199
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2534,6 +2535,7 @@ MonoBehaviour:
   backSlot: {fileID: 1820448905}
   shiftCooldown: 5
   cooldownBar: {fileID: 1704649910}
+  overlay: {fileID: 1875056076}
   audioPlayer: {fileID: 239311224}
 --- !u!82 &239311223
 AudioSource:
@@ -3225,6 +3227,7 @@ MonoBehaviour:
   backSlot: {fileID: 1977571778}
   shiftCooldown: 5
   cooldownBar: {fileID: 1149649333}
+  overlay: {fileID: 403573380}
   audioPlayer: {fileID: 285029452}
 --- !u!114 &285029452
 MonoBehaviour:
@@ -13538,6 +13541,7 @@ MonoBehaviour:
   backSlot: {fileID: 1701480349}
   shiftCooldown: 5
   cooldownBar: {fileID: 731244227}
+  overlay: {fileID: 838164357}
   audioPlayer: {fileID: 354941207}
 --- !u!114 &354941207
 MonoBehaviour:
@@ -31882,6 +31886,7 @@ MonoBehaviour:
   backSlot: {fileID: 898634170}
   shiftCooldown: 5
   cooldownBar: {fileID: 1980478596}
+  overlay: {fileID: 175404873}
   audioPlayer: {fileID: 620376863}
 --- !u!114 &620376863
 MonoBehaviour:
@@ -58078,6 +58083,7 @@ MonoBehaviour:
   backSlot: {fileID: 50239579}
   shiftCooldown: 5
   cooldownBar: {fileID: 2065395119}
+  overlay: {fileID: 193641555}
   audioPlayer: {fileID: 1176608535}
 --- !u!4 &1176608534
 Transform:

@@ -146,7 +146,7 @@ public class LaneSlot : MonoBehaviour, IPointerClickHandler
         if (selectable)
         {
             var chicken = Instantiate(rewardManager.selectedChicken.prefab, transform.position, Quaternion.identity);
-            ReceiveChicken(chicken);
+            ReceiveChicken(chicken, false);
 
             rewardManager.FinishChickenReward();
         }

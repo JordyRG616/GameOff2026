@@ -16,6 +16,9 @@ public class ConsumableManager : FractaManager
     {
         var inputManager = GetManager<InputManager>();
         inputManager.OnActionCancelled.Enlist(CancelConsumable);
+
+        var enemyManager = GetManager<EnemyManager>();
+        enemyManager.OnWaveEnded.Enlist(ClearConsumables);
     }
 
     public void InitiateConsumable(ConsumableData data)
@@ -55,4 +58,11 @@ public class ConsumableManager : FractaManager
         OnConsumableResultDone.Fire(false);
         usingConsumable = false;
     }
+    
+    private void ClearConsumables()
+    {
+        var eggs = GameVariables.GetVariable<int>("Eggs");
+        eggs.Value = 0;
+    }
+
 }
