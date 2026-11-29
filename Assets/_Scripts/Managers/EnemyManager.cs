@@ -6,26 +6,57 @@ using Random = UnityEngine.Random;
 
 public class EnemyManager : FractaManager
 {
+    public Signal OnWaveEnded = new();
+    
     [SerializeField] private float spawnTime = 10f;
     [Space]
     [SerializeField] private Enemy enemyPrefab;
-    [SerializeField] private List<EnemyBatch> batches;
+    [SerializeField] private List<Wave> waves;
     [SerializeField] private List<float> laneHeights;
 
     private int batchIndex = 0;
+    private int waveIndex = 0;
     private EnemyBatch currentBatch;
+    private Wave currentWave;
 
     private int spawnedEnemies = 0;
+    private int waveEnemyCount = 0;
     private int killedEnemies = 0;
+    private int unlockedLanes = 0;
+
+    private RewardManager rewardManager;
+    private UIManager uiManager;
     
     private List<Enemy> allEnemies = new();
+    private List<EnemyBatch> batches = new();
     private Queue<Enemy> inactiveEnemies = new();
 
     public List<Enemy> activeEnemies => allEnemies.FindAll(x => x.isActiveAndEnabled);
-    
-    
+
+
     private void Start()
     {
+        rewardManager = GetManager<RewardManager>();
+        uiManager = GetManager<UIManager>();
+    }
+
+    public void StartNextWave()
+    {
+        if (unlockedLanes < 5)
+        {
+            unlockedLanes += 2;
+            unlockedLanes = Mathf.Min(5, unlockedLanes);
+        }
+        
+        uiManager.SetWaveProgress(0);
+        currentWave = waves[waveIndex];
+        
+        waveIndex++;
+        waveEnemyCount = 0;
+        batchIndex = 0;
+        
+        batches = currentWave.batches;
+        
         StartNextBatch();
         StartCoroutine(SpawnEnemies());
     }
@@ -47,6 +78,8 @@ public class EnemyManager : FractaManager
             SpawnEnemy();
             
             spawnedEnemies++;
+            waveEnemyCount++;
+            uiManager.SetWaveProgress((float)waveEnemyCount / currentWave.TotalEnemies);
             
             if(spawnedEnemies == currentBatch.enemyAmount)
                 yield break;
@@ -58,7 +91,8 @@ public class EnemyManager : FractaManager
     private void SpawnEnemy()
     {
         var pos = transform.position;
-        pos.y = laneHeights.GetRandom();
+        var rdm = Random.Range(0, unlockedLanes);
+        pos.y = laneHeights[rdm];
 
         Enemy enemy;
         
@@ -161,7 +195,17 @@ public class EnemyManager : FractaManager
                 StartNextBatch();
                 StartCoroutine(SpawnEnemies());
             }
+            else
+            {
+                DropWaveRewards();
+                OnWaveEnded.Fire();
+            }
         }
+    }
+
+    private void DropWaveRewards()
+    {
+        rewardManager.DropRewards(currentWave.rewards);
     }
 
     public Enemy GetRandomEnemy()
@@ -176,4 +220,31 @@ public struct EnemyBatch
     public int enemyAmount;
     public float spawnTime;
     public bool last;
+}
+
+[System.Serializable]
+public class Wave
+{
+    public List<EnemyBatch> batches;
+    public List<DropBase> rewards;
+
+    private int _enemyCount = -1;
+    public int TotalEnemies
+    {
+        get
+        {
+            if (_enemyCount == -1)
+            {
+                var count = 0;
+                foreach (var batch in batches)
+                {
+                    count += batch.enemyAmount;
+                }
+                
+                _enemyCount = count;
+            }
+
+            return _enemyCount;
+        }
+    }
 }

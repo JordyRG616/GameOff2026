@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using UnityEngine;
+using Random = UnityEngine.Random;
 
 public class RewardManager : FractaManager
 {
@@ -10,6 +11,7 @@ public class RewardManager : FractaManager
     [SerializeField] private List<ChickenData> chickens = new();
     [Space]
     [SerializeField] private CanvasGroup button;
+    [SerializeField] private Vector2 dropPosition;
     [SerializeField] private List<ChickenBox> chickenBoxes = new();
 
     private CanvasGroup canvasGroup;
@@ -69,5 +71,14 @@ public class RewardManager : FractaManager
     public void FinishChickenReward()
     {
         OnSelectionFinished.Fire();
+    }
+
+    public void DropRewards(List<DropBase> currentWaveRewards)
+    {
+        foreach (var reward in currentWaveRewards)
+        {
+            var rdm = Random.insideUnitCircle.normalized;
+            Instantiate(reward, dropPosition + rdm, Quaternion.identity);
+        }
     }
 }
