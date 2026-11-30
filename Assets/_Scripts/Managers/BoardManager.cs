@@ -41,4 +41,9 @@ public class BoardManager : FractaManager
         var lane = lanes[laneIndex];
         lane.DoShift();
     }
+
+    public Lane GetLane(int laneIndex)
+    {
+        return lanes[laneIndex];
+    }
 }
