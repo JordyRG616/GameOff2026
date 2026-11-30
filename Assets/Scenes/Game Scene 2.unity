@@ -1772,15 +1772,18 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyManager
   spawnTime: 3
-  enemyPrefab: {fileID: 1582218667162442706, guid: c9f3020978294bc468c442ed986080c5, type: 3}
   waves:
   - batches:
     - enemyAmount: 10
       spawnTime: 4
       last: 0
+      enemies:
+      - {fileID: 1582218667162442706, guid: c9f3020978294bc468c442ed986080c5, type: 3}
     - enemyAmount: 10
       spawnTime: 3
       last: 1
+      enemies:
+      - {fileID: 1582218667162442706, guid: c9f3020978294bc468c442ed986080c5, type: 3}
     rewards:
     - {fileID: 7979977565909036650, guid: a2b04e4974a58da428c74161bc7d691c, type: 3}
     - {fileID: 7979977565909036650, guid: a2b04e4974a58da428c74161bc7d691c, type: 3}
@@ -1789,12 +1792,18 @@ MonoBehaviour:
     - enemyAmount: 20
       spawnTime: 3
       last: 0
+      enemies:
+      - {fileID: 1582218667162442706, guid: c9f3020978294bc468c442ed986080c5, type: 3}
     - enemyAmount: 15
       spawnTime: 2
       last: 0
+      enemies:
+      - {fileID: 1582218667162442706, guid: c9f3020978294bc468c442ed986080c5, type: 3}
     - enemyAmount: 10
       spawnTime: 1
       last: 1
+      enemies:
+      - {fileID: 1582218667162442706, guid: c9f3020978294bc468c442ed986080c5, type: 3}
     rewards:
     - {fileID: 7979977565909036650, guid: a2b04e4974a58da428c74161bc7d691c, type: 3}
     - {fileID: 7979977565909036650, guid: a2b04e4974a58da428c74161bc7d691c, type: 3}
@@ -1802,15 +1811,107 @@ MonoBehaviour:
     - enemyAmount: 10
       spawnTime: 4
       last: 0
+      enemies:
+      - {fileID: 1582218667162442706, guid: c9f3020978294bc468c442ed986080c5, type: 3}
     - enemyAmount: 15
       spawnTime: 1
       last: 0
+      enemies:
+      - {fileID: 1582218667162442706, guid: c9f3020978294bc468c442ed986080c5, type: 3}
+      - {fileID: 1582218667162442706, guid: c9f3020978294bc468c442ed986080c5, type: 3}
+      - {fileID: 1582218667162442706, guid: c9f3020978294bc468c442ed986080c5, type: 3}
+      - {fileID: 1582218667162442706, guid: c9f3020978294bc468c442ed986080c5, type: 3}
+      - {fileID: 1691878143681148091, guid: 2f424039aca56584286def89f967cce8, type: 3}
     - enemyAmount: 15
       spawnTime: 3
       last: 0
+      enemies:
+      - {fileID: 1582218667162442706, guid: c9f3020978294bc468c442ed986080c5, type: 3}
+      - {fileID: 1582218667162442706, guid: c9f3020978294bc468c442ed986080c5, type: 3}
+      - {fileID: 1691878143681148091, guid: 2f424039aca56584286def89f967cce8, type: 3}
     - enemyAmount: 20
       spawnTime: 0.5
       last: 1
+      enemies:
+      - {fileID: 1582218667162442706, guid: c9f3020978294bc468c442ed986080c5, type: 3}
+      - {fileID: 1582218667162442706, guid: c9f3020978294bc468c442ed986080c5, type: 3}
+      - {fileID: 1582218667162442706, guid: c9f3020978294bc468c442ed986080c5, type: 3}
+      - {fileID: 1582218667162442706, guid: c9f3020978294bc468c442ed986080c5, type: 3}
+      - {fileID: 1691878143681148091, guid: 2f424039aca56584286def89f967cce8, type: 3}
+    rewards:
+    - {fileID: 7979977565909036650, guid: a2b04e4974a58da428c74161bc7d691c, type: 3}
+    - {fileID: 7979977565909036650, guid: a2b04e4974a58da428c74161bc7d691c, type: 3}
+  - batches:
+    - enemyAmount: 15
+      spawnTime: 4
+      last: 0
+      enemies:
+      - {fileID: 1582218667162442706, guid: c9f3020978294bc468c442ed986080c5, type: 3}
+      - {fileID: 1691878143681148091, guid: 2f424039aca56584286def89f967cce8, type: 3}
+    - enemyAmount: 20
+      spawnTime: 1
+      last: 0
+      enemies:
+      - {fileID: 1582218667162442706, guid: c9f3020978294bc468c442ed986080c5, type: 3}
+      - {fileID: 1582218667162442706, guid: c9f3020978294bc468c442ed986080c5, type: 3}
+      - {fileID: 1582218667162442706, guid: c9f3020978294bc468c442ed986080c5, type: 3}
+      - {fileID: 1691878143681148091, guid: 2f424039aca56584286def89f967cce8, type: 3}
+    - enemyAmount: 20
+      spawnTime: 3
+      last: 0
+      enemies:
+      - {fileID: 1582218667162442706, guid: c9f3020978294bc468c442ed986080c5, type: 3}
+      - {fileID: 1582218667162442706, guid: c9f3020978294bc468c442ed986080c5, type: 3}
+      - {fileID: 6523254473473511496, guid: e73a278ad5a534148b62a1ac2c81dcbb, type: 3}
+    - enemyAmount: 30
+      spawnTime: 0.5
+      last: 1
+      enemies:
+      - {fileID: 1582218667162442706, guid: c9f3020978294bc468c442ed986080c5, type: 3}
+      - {fileID: 1582218667162442706, guid: c9f3020978294bc468c442ed986080c5, type: 3}
+      - {fileID: 1582218667162442706, guid: c9f3020978294bc468c442ed986080c5, type: 3}
+      - {fileID: 6523254473473511496, guid: e73a278ad5a534148b62a1ac2c81dcbb, type: 3}
+      - {fileID: 1691878143681148091, guid: 2f424039aca56584286def89f967cce8, type: 3}
+    rewards:
+    - {fileID: 7979977565909036650, guid: a2b04e4974a58da428c74161bc7d691c, type: 3}
+    - {fileID: 7979977565909036650, guid: a2b04e4974a58da428c74161bc7d691c, type: 3}
+  - batches:
+    - enemyAmount: 20
+      spawnTime: 3
+      last: 0
+      enemies:
+      - {fileID: 1582218667162442706, guid: c9f3020978294bc468c442ed986080c5, type: 3}
+      - {fileID: 1582218667162442706, guid: c9f3020978294bc468c442ed986080c5, type: 3}
+      - {fileID: 1582218667162442706, guid: c9f3020978294bc468c442ed986080c5, type: 3}
+      - {fileID: 1691878143681148091, guid: 2f424039aca56584286def89f967cce8, type: 3}
+      - {fileID: 6523254473473511496, guid: e73a278ad5a534148b62a1ac2c81dcbb, type: 3}
+    - enemyAmount: 20
+      spawnTime: 1
+      last: 0
+      enemies:
+      - {fileID: 1582218667162442706, guid: c9f3020978294bc468c442ed986080c5, type: 3}
+      - {fileID: 1582218667162442706, guid: c9f3020978294bc468c442ed986080c5, type: 3}
+      - {fileID: 1691878143681148091, guid: 2f424039aca56584286def89f967cce8, type: 3}
+      - {fileID: 1691878143681148091, guid: 2f424039aca56584286def89f967cce8, type: 3}
+    - enemyAmount: 25
+      spawnTime: 2
+      last: 0
+      enemies:
+      - {fileID: 1582218667162442706, guid: c9f3020978294bc468c442ed986080c5, type: 3}
+      - {fileID: 1582218667162442706, guid: c9f3020978294bc468c442ed986080c5, type: 3}
+      - {fileID: 1582218667162442706, guid: c9f3020978294bc468c442ed986080c5, type: 3}
+      - {fileID: 1582218667162442706, guid: c9f3020978294bc468c442ed986080c5, type: 3}
+      - {fileID: 1582218667162442706, guid: c9f3020978294bc468c442ed986080c5, type: 3}
+      - {fileID: 6523254473473511496, guid: e73a278ad5a534148b62a1ac2c81dcbb, type: 3}
+      - {fileID: 6523254473473511496, guid: e73a278ad5a534148b62a1ac2c81dcbb, type: 3}
+    - enemyAmount: 40
+      spawnTime: 1
+      last: 1
+      enemies:
+      - {fileID: 1582218667162442706, guid: c9f3020978294bc468c442ed986080c5, type: 3}
+      - {fileID: 1582218667162442706, guid: c9f3020978294bc468c442ed986080c5, type: 3}
+      - {fileID: 6523254473473511496, guid: e73a278ad5a534148b62a1ac2c81dcbb, type: 3}
+      - {fileID: 1691878143681148091, guid: 2f424039aca56584286def89f967cce8, type: 3}
     rewards:
     - {fileID: 7979977565909036650, guid: a2b04e4974a58da428c74161bc7d691c, type: 3}
     - {fileID: 7979977565909036650, guid: a2b04e4974a58da428c74161bc7d691c, type: 3}

@@ -71,6 +71,9 @@ public class LaneSlot : MonoBehaviour, IPointerClickHandler
 
     public void ReceiveChicken(Chicken chicken, bool doShift = true)
     {
+        if(chicken == null)
+            return;
+        
         if (currentChicken != null)
         {
             currentChicken.HealthModule.OnDeath.Delist(CheckDeath);
@@ -112,7 +115,8 @@ public class LaneSlot : MonoBehaviour, IPointerClickHandler
 
     public void ShiftChicken()
     {
-        StartCoroutine(MoveChicken());
+        if(currentChicken)
+            StartCoroutine(MoveChicken());
     }
 
     private IEnumerator MoveChicken()

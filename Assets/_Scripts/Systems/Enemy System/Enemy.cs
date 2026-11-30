@@ -1,6 +1,7 @@
 using System;
 using System.Collections;
 using UnityEngine;
+using Random = UnityEngine.Random;
 
 public class Enemy : MonoBehaviour
 {
@@ -8,15 +9,24 @@ public class Enemy : MonoBehaviour
     [SerializeField] private ParticleSystem damageFeedback;
     [SerializeField] private AudioPlayer audioPlayer;
     [Space]
+    [SerializeField] private bool trapper;
+    [SerializeField] private bool floater;
+    [SerializeField] private float floatDuration;
+    [Space]
     [SerializeField] private float speed = 1f;
     [SerializeField] private float damage = 5f;
     [SerializeField] private float hitCooldown = 2f;
 
+    private BoardManager boardManager;
+    
     private float hitTimer;
+    private float floatTimer;
     private Chicken currentTarget;
     private LaneSlot currentLaneSlot;
     private bool frozen;
+    private int laneIndex;
     private int direction = 1;
+    private int verticalMovement = 0;
         
     public HealthModule HealthModule => healthModule;
 
@@ -24,6 +34,8 @@ public class Enemy : MonoBehaviour
     private void Start()
     {
         healthModule.OnDeath.Enlist(ClearTarget);
+        healthModule.OnDeath.Enlist(UndoTrapperLock);
+
     }
 
     private void OnEnable()
@@ -32,6 +44,27 @@ public class Enemy : MonoBehaviour
 
         direction = 1;
         transform.localScale = Vector3.one * .21f;
+    }
+    
+    public void SetLane(int rdmIndex)
+    {
+        laneIndex = rdmIndex;
+
+        if (trapper)
+        {
+            boardManager = FractaManager.GetManager<BoardManager>();
+            var lane = boardManager.GetLane(laneIndex);
+            lane.SetShiftLocked(true);
+        }
+    }
+
+    private void UndoTrapperLock(GameObject _)
+    {
+        if (trapper)
+        {
+            var lane = boardManager.GetLane(laneIndex);
+            lane.SetShiftLocked(false);
+        }
     }
 
     private void Update()
@@ -48,9 +81,42 @@ public class Enemy : MonoBehaviour
             
             return;
         }
-        
-        if(!frozen)
-            transform.position += Vector3.left * (speed * Time.deltaTime * direction);
+
+        if (floater)
+        {
+            floatTimer += Time.deltaTime;
+
+            if (floatTimer >= 3f && verticalMovement == 0)
+            {
+                if (laneIndex == 0)
+                {
+                    verticalMovement = -1;
+                    laneIndex++;
+                } else if (laneIndex == 4)
+                {
+                    verticalMovement = 1;
+                    laneIndex--;
+                }
+                else
+                {
+                    verticalMovement = (int)Mathf.Sign(Random.Range(-1f, 1f));
+                    laneIndex -= verticalMovement;
+                }
+                
+                floatTimer = 0;
+            } 
+            else if (floatTimer >= floatDuration && verticalMovement != 0)
+            {
+                verticalMovement = 0;
+                floatTimer = 0;
+            }
+        }
+
+        if (!frozen)
+        {
+            var dir = Vector3.left + Vector3.up * verticalMovement;
+            transform.position += dir * (speed * Time.deltaTime * direction);
+        }
     }
 
     public void TakeDamage(float damage)

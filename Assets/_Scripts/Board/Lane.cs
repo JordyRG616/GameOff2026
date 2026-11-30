@@ -14,6 +14,7 @@ public class Lane : MonoBehaviour
     [SerializeField] private AudioPlayer audioPlayer;
 
     private bool shifting;
+    private bool shiftLocked;
     private float timer;
     
     private void Start()
@@ -32,7 +33,9 @@ public class Lane : MonoBehaviour
 
     public void DoShift()
     {
-        if(!frontSlot.HasLivingChicken || !backSlot.HasLivingChicken || shifting)
+        var canShift = shifting;
+        
+        if(canShift || shiftLocked)
             return;
         
         frontSlot.ShiftChicken();
@@ -63,5 +66,10 @@ public class Lane : MonoBehaviour
             shifting = false;
             timer = 0;
         }
+    }
+
+    public void SetShiftLocked(bool locked)
+    {
+        shiftLocked = locked;
     }
 }

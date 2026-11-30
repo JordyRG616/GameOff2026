@@ -10,7 +10,6 @@ public class EnemyManager : FractaManager
     
     [SerializeField] private float spawnTime = 10f;
     [Space]
-    [SerializeField] private Enemy enemyPrefab;
     [SerializeField] private List<Wave> waves;
     [SerializeField] private List<float> laneHeights;
 
@@ -93,8 +92,8 @@ public class EnemyManager : FractaManager
     private void SpawnEnemy()
     {
         var pos = transform.position;
-        var rdm = Random.Range(0, unlockedLanes);
-        pos.y = laneHeights[rdm];
+        var rdmIndex = Random.Range(0, unlockedLanes);
+        pos.y = laneHeights[rdmIndex];
 
         Enemy enemy;
         
@@ -106,10 +105,13 @@ public class EnemyManager : FractaManager
         }
         else
         {
+            var enemyPrefab = currentBatch.enemies.GetRandom();
             enemy = Instantiate(enemyPrefab, pos, enemyPrefab.transform.rotation);
             allEnemies.Add(enemy);
             enemy.HealthModule.OnDeath.Enlist(ReturnEnemy);
         }
+        
+        enemy.SetLane(rdmIndex);
     }
 
     public int GetEnemiesInLane(int laneIndex)
@@ -223,6 +225,8 @@ public struct EnemyBatch
     public int enemyAmount;
     public float spawnTime;
     public bool last;
+    [Space]
+    public List<Enemy> enemies;
 }
 
 [System.Serializable]
