@@ -14,6 +14,15 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ChickenData
   portrait: {fileID: 2360009017571489029, guid: 0bc1878c3f244f548b81f433776d60de, type: 3}
   prefab: {fileID: 4956713302886893189, guid: dc40afda24f694e4b9d65de7e48c0afb, type: 3}
-  baseDescription: 
-  shiftDescription: 
-  resourceDescription: 
+  baseDescription: '<i><size=80%>Attack</i></size>
+
+    4 seconds: Shoots six times
+    straightforward, dealing low damage.'
+  shiftDescription: '<i><size=80%>Shift action</i></size>
+
+    For 3 seconds, shoots
+    without need to reload.'
+  resourceDescription: '<i><size=80%>Consumable</i></size>
+
+    Any chicken: Raise
+    it''s reload speed by 50% for 5 seconds.'

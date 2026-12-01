@@ -9882,9 +9882,13 @@ MonoBehaviour:
   healthModule: {fileID: -3943744999807852991}
   damageFeedback: {fileID: 4847046402414375792}
   audioPlayer: {fileID: 1101419473633509779}
+  trapper: 0
+  floater: 0
+  floatDuration: 0
   speed: 1
   damage: 10
   hitCooldown: 2
+  healthIncrease: 5
 --- !u!70 &679901539404537781
 CapsuleCollider2D:
   m_ObjectHideFlags: 0

@@ -14,6 +14,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ChickenData
   portrait: {fileID: -5457269214069766662, guid: b1665ba38f67c2749bda9fda2d948da2, type: 3}
   prefab: {fileID: 6787401011643282151, guid: f4b3edd5f1d2f8a4f8876aec1139668a, type: 3}
-  baseDescription: 
-  shiftDescription: 
-  resourceDescription: 
+  baseDescription: <i><size=80%>Attack</i></size>
+  shiftDescription: <i><size=80%>Shift action</i></size>
+  resourceDescription: <i><size=80%>Consumable</i></size>

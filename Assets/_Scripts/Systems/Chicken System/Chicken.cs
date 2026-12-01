@@ -201,6 +201,7 @@ public class Chicken : SerializedMonoBehaviour
 
     public void OnParticleOver()
     {
+        Debug.Log("OnParticleOver");
         animator.SetTrigger("Stop");
     }
     

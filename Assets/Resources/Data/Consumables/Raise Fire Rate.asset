@@ -13,6 +13,9 @@ MonoBehaviour:
   m_Name: Raise Fire Rate
   m_EditorClassIdentifier: Assembly-CSharp::ConsumableData
   icon: {fileID: 5457714318762293495, guid: e97084672ee37b14d8f56ff8f1a5f19f, type: 3}
+  tip: 'Left click on a chicken to apply.
+
+    Right click anywhere to cancel.'
   consumableType: 1
   target: 0
   cost: 5

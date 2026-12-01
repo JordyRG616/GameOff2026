@@ -19775,7 +19775,7 @@ MonoBehaviour:
     regen: 0
     damage: 2
     cooldown: 4
-    shiftDuration: 2
+    shiftDuration: 3
     burnDuration: 0
   mainWeapon: {fileID: 6342298693161617883}
   shiftWeapon: {fileID: 8613068089646691707}

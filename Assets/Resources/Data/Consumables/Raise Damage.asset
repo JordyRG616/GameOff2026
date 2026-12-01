@@ -13,9 +13,12 @@ MonoBehaviour:
   m_Name: Raise Damage
   m_EditorClassIdentifier: Assembly-CSharp::ConsumableData
   icon: {fileID: 619511485127141353, guid: a38b2dbcddef2a14da416e59b27f29a3, type: 3}
+  tip: 'Left click on a chicken to apply.
+
+    Right click anywhere to cancel.'
   consumableType: 0
   target: 0
   cost: 5
   percentage: 1
-  duration: 5
+  duration: 3
   bomb: {fileID: 0}

@@ -11,6 +11,8 @@ public class ConsumableManager : FractaManager
     public int MaxConsumables;
     public bool usingConsumable = false;
 
+    private UIManager uiManager;
+    
 
     private void Start()
     {
@@ -19,6 +21,8 @@ public class ConsumableManager : FractaManager
 
         var enemyManager = GetManager<EnemyManager>();
         enemyManager.OnWaveEnded.Enlist(ClearConsumables);
+        
+        uiManager = GetManager<UIManager>();
     }
 
     public void InitiateConsumable(ConsumableData data)
@@ -41,9 +45,14 @@ public class ConsumableManager : FractaManager
         ChickenTarget = null;
         
         WaitingForChickenTarget.Fire();
+        
+        uiManager.ShowTooltip(data.tip);
+        
         yield return new WaitUntil(() => ChickenTarget != null);
 
         data.ApplyToChicken(ChickenTarget);
+        
+        uiManager.ShowTooltip(null);
         
         OnConsumableResultDone.Fire(true);
         usingConsumable = false;
