@@ -7,6 +7,7 @@ using Random = UnityEngine.Random;
 public class EnemyManager : FractaManager
 {
     public Signal OnWaveEnded = new();
+    public Signal<bool> OnGameOver = new();
     
     [SerializeField] private float spawnTime = 10f;
     [Space]
@@ -46,6 +47,12 @@ public class EnemyManager : FractaManager
         {
             unlockedLanes += 2;
             unlockedLanes = Mathf.Min(5, unlockedLanes);
+        }
+
+        if (waveIndex >= waves.Count)
+        {
+            OnGameOver.Fire(true);
+            return;
         }
         
         uiManager.SetWaveProgress(0);
@@ -216,6 +223,12 @@ public class EnemyManager : FractaManager
     public Enemy GetRandomEnemy()
     {
         return activeEnemies.GetRandom();
+    }
+
+    public void Stop()
+    {
+        StopAllCoroutines();
+        OnGameOver.Fire(false);
     }
 }
 

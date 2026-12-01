@@ -14649,6 +14649,7 @@ GameObject:
   - component: {fileID: 4942847414769737872}
   - component: {fileID: 3368662577535976758}
   - component: {fileID: 3358411775257499284}
+  - component: {fileID: 267700149948554926}
   m_Layer: 0
   m_Name: t1 (3)
   m_TagString: Untagged
@@ -14753,6 +14754,33 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &267700149948554926
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2703120288269401169}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9752d7bd94df47341bad34283720d165, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ChickenAnimationLink
+  OnFire:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 707499351841477317}
+        m_TargetAssemblyTypeName: Chicken, Assembly-CSharp
+        m_MethodName: Fire
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!1 &2722942996328159961
 GameObject:
   m_ObjectHideFlags: 0
@@ -14827,6 +14855,7 @@ MonoBehaviour:
     burnDuration: 0
   mainWeapon: {fileID: 8392720919724970112}
   shiftWeapon: {fileID: 2132063589677015654}
+  animator: {fileID: 3358411775257499284}
   healthModule: {fileID: -2027783421185371195}
   spriteRenderer: {fileID: 3368662577535976758}
   audioPlayer: {fileID: 7938608231367140679}
@@ -14959,8 +14988,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AudioPlayer
   audioSource: {fileID: 1854743282956496456}
+  audioClips: []
   repeat: 1
   interval: 0
+  maxInstance: 0
 --- !u!1 &3080354470411140501
 GameObject:
   m_ObjectHideFlags: 0

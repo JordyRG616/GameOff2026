@@ -4847,6 +4847,7 @@ GameObject:
   - component: {fileID: 7905637924207636396}
   - component: {fileID: 2773064724726869907}
   - component: {fileID: 2221673517081893363}
+  - component: {fileID: 7599002436712938679}
   m_Layer: 0
   m_Name: t1 (1)
   m_TagString: Untagged
@@ -4951,6 +4952,33 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &7599002436712938679
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 335565254849469299}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9752d7bd94df47341bad34283720d165, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ChickenAnimationLink
+  OnFire:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 3399424583981501133}
+        m_TargetAssemblyTypeName: Chicken, Assembly-CSharp
+        m_MethodName: Fire
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!1 &2802600129749517455
 GameObject:
   m_ObjectHideFlags: 0
@@ -5025,6 +5053,7 @@ MonoBehaviour:
     burnDuration: 0
   mainWeapon: {fileID: 6926910768000029481}
   shiftWeapon: {fileID: 3973319202481815662}
+  animator: {fileID: 2221673517081893363}
   healthModule: {fileID: -2815313896543305188}
   spriteRenderer: {fileID: 2773064724726869907}
   audioPlayer: {fileID: 2075100037986321987}
@@ -5157,8 +5186,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AudioPlayer
   audioSource: {fileID: 337968844844633447}
+  audioClips: []
   repeat: 1
   interval: 0
+  maxInstance: 0
 --- !u!1 &4161123036940693658
 GameObject:
   m_ObjectHideFlags: 0
@@ -10056,7 +10087,7 @@ ParticleSystem:
   serializedVersion: 8
   lengthInSec: 5.2
   simulationSpeed: 1
-  stopAction: 0
+  stopAction: 3
   cullingMode: 0
   ringBufferMode: 0
   ringBufferLoopRange: {x: 0, y: 1}
@@ -19843,7 +19874,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 0.024955682, z: -0, w: 0.99968857}
   m_LocalPosition: {x: -1.712151, y: -1.2380952, z: 0.08553573}
-  m_LocalScale: {x: 4.7619047, y: 4.7619047, z: 4.7619047}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 144936878947516861}

@@ -9,6 +9,9 @@ public class UIManager : FractaManager
     [Space]
     [SerializeField] private GameObject nextWaveButton;
     [SerializeField] private Image waveProgress;
+    [Space]
+    [SerializeField] private GameObject wonScreen;
+    [SerializeField] private GameObject lostScreen;
 
     private ConsumableManager consumableManager;
 
@@ -19,6 +22,15 @@ public class UIManager : FractaManager
         
         var enemyManager = GetManager<EnemyManager>();
         enemyManager.OnWaveEnded.Enlist(ShowButton);
+        enemyManager.OnGameOver.Enlist(ShowEndScreen);
+    }
+
+    private void ShowEndScreen(bool won)
+    {
+        if(won)
+            wonScreen.SetActive(true);
+        else
+            lostScreen.SetActive(true);
     }
 
     private void ShowButton()

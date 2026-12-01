@@ -15,4 +15,9 @@ public class ChickenWeapon : MonoBehaviour
             chicken.OnEnemyHit.Fire(enemy);
         }
     }
+
+    private void OnParticleSystemStopped()
+    {
+        chicken.OnParticleOver();
+    }
 }
