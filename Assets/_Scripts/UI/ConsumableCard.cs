@@ -28,7 +28,7 @@ public class ConsumableCard : MonoBehaviour, IPointerClickHandler
     private void DestroySelf()
     {
         var enemyManager = FractaManager.GetManager<EnemyManager>();
-        enemyManager.OnWaveEnded.Enlist(DestroySelf);
+        enemyManager.OnWaveEnded.Delist(DestroySelf);
 
         Destroy(gameObject);
     }

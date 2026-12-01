@@ -19780,6 +19780,10 @@ PrefabInstance:
       value: 20
       objectReference: {fileID: 0}
     - target: {fileID: 1582218667162442706, guid: c9f3020978294bc468c442ed986080c5, type: 3}
+      propertyPath: speed
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 1582218667162442706, guid: c9f3020978294bc468c442ed986080c5, type: 3}
       propertyPath: damage
       value: 20
       objectReference: {fileID: 0}

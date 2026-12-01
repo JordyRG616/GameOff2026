@@ -24613,6 +24613,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: 1582218667162442706, guid: c9f3020978294bc468c442ed986080c5, type: 3}
+      propertyPath: speed
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1582218667162442706, guid: c9f3020978294bc468c442ed986080c5, type: 3}
       propertyPath: floater
       value: 1
       objectReference: {fileID: 0}

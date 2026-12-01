@@ -9885,7 +9885,7 @@ MonoBehaviour:
   trapper: 0
   floater: 0
   floatDuration: 0
-  speed: 1
+  speed: 0.75
   damage: 10
   hitCooldown: 2
   healthIncrease: 5

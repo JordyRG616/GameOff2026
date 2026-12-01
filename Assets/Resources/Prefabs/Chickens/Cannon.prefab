@@ -14850,7 +14850,7 @@ MonoBehaviour:
     maxHealth: 120
     regen: 0
     damage: 15
-    cooldown: 8
+    cooldown: 7
     shiftDuration: 2
     burnDuration: 0
   mainWeapon: {fileID: 8392720919724970112}

@@ -16,7 +16,7 @@ MonoBehaviour:
   prefab: {fileID: 707499351841477317, guid: 834b811ff360c204ebd981e6895d6f6a, type: 3}
   baseDescription: '<i><size=80%>Attack</i></size>
 
-    8 seconds: Shoots a cannonball
+    7 seconds: Shoots a cannonball
     straightforward that deals heavy damage.'
   shiftDescription: '<i><size=80%>Shift action</i></size>
 

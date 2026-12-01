@@ -9853,7 +9853,7 @@ ParticleSystem:
   ringBufferMode: 0
   ringBufferLoopRange: {x: 0, y: 1}
   emitterVelocityMode: 1
-  looping: 1
+  looping: 0
   prewarm: 0
   playOnAwake: 0
   useUnscaledTime: 0
@@ -34434,20 +34434,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Chicken
   serializationData:
-    SerializedFormat: 2
-    SerializedBytes: 
+    SerializedFormat: 0
+    SerializedBytes: 01010a0000004f006e0045006e0065006d0079004800690074002f00000000013d0000005300690067006e0061006c00600031005b005b0045006e0065006d0079002c00200041007300730065006d0062006c0079002d004300530068006100720070005d005d002c00200041007300730065006d0062006c0079002d004300530068006100720070002d006600690072007300740070006100730073000000000005
     ReferencedUnityObjects: []
     SerializedBytesString: 
     Prefab: {fileID: 0}
     PrefabModificationsReferencedUnityObjects: []
     PrefabModifications: []
-    SerializationNodes:
-    - Name: OnEnemyHit
-      Entry: 7
-      Data: 0|Signal`1[[Enemy, Assembly-CSharp]], Assembly-CSharp-firstpass
-    - Name: 
-      Entry: 8
-      Data: 
+    SerializationNodes: []
   parameters:
     maxHealth: 60
     regen: 0

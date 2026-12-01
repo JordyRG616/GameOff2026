@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 478c73156088a6c4db1f2d1288a44a7b, type: 3}
   m_Name: Apply Burn
   m_EditorClassIdentifier: Assembly-CSharp::ConsumableData
-  icon: {fileID: 0}
+  icon: {fileID: -8906721411473244431, guid: 07cf20df84eaa2447839d9e1837ce843, type: 3}
   tip: 'Left click on a chicken to apply.
 
     Right click anywhere to cancel.'
