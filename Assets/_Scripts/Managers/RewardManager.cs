@@ -64,6 +64,7 @@ public class RewardManager : FractaManager
     public void ChoseChicken()
     {
         OnChickenSelected.Fire(selectedChicken);
+        
         canvasGroup.alpha = 0;
         canvasGroup.blocksRaycasts = false;
     }
@@ -71,6 +72,8 @@ public class RewardManager : FractaManager
     public void FinishChickenReward()
     {
         OnSelectionFinished.Fire();
+        chickenBoxes.ForEach(box => box.SetSelected(false));
+        selectedChicken = null;
     }
 
     public void DropRewards(List<DropBase> currentWaveRewards)

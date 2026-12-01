@@ -19614,6 +19614,7 @@ GameObject:
   - component: {fileID: 172816835013412294}
   - component: {fileID: 3726272157779660572}
   - component: {fileID: 4725770768780096056}
+  - component: {fileID: 4354561320263717984}
   m_Layer: 0
   m_Name: t1 (4)
   m_TagString: Untagged
@@ -19718,6 +19719,33 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &4354561320263717984
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3255554381975478976}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9752d7bd94df47341bad34283720d165, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ChickenAnimationLink
+  OnFire:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 6980204051566865168}
+        m_TargetAssemblyTypeName: Chicken, Assembly-CSharp
+        m_MethodName: Fire
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!1 &3265153172113211069
 GameObject:
   m_ObjectHideFlags: 0
@@ -34429,9 +34457,10 @@ MonoBehaviour:
     burnDuration: 0
   mainWeapon: {fileID: 2131645907504443871}
   shiftWeapon: {fileID: 6534486943270126819}
+  animator: {fileID: 4725770768780096056}
   healthModule: {fileID: 142337961656003569}
   spriteRenderer: {fileID: 3726272157779660572}
-  audioPlayer: {fileID: 0}
+  audioPlayer: {fileID: 7751127099709592110}
   timeToDrop: 7
   eggDrop: {fileID: 7849634867574789211, guid: 094c537e76cd2654d811e819797d308c, type: 3}
   consumableDrops:
@@ -34561,8 +34590,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AudioPlayer
   audioSource: {fileID: 2091145909221462436}
+  audioClips: []
   repeat: 1
   interval: 0
+  maxInstance: 0
 --- !u!1 &7383088617251238894
 GameObject:
   m_ObjectHideFlags: 0

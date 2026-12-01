@@ -4,6 +4,8 @@ using UnityEngine;
 
 public class BoardManager : FractaManager
 {
+    [SerializeField] private HealthModule houseHealth;
+    [Space]
     [SerializeField] private List<Lane> lanes;
 
     private EnemyManager enemyManager;
@@ -16,9 +18,16 @@ public class BoardManager : FractaManager
 
         enemyManager = GetManager<EnemyManager>();
         enemyManager.OnWaveEnded.Enlist(UnlockSecondLanes);
+
+        houseHealth.OnDeath.Enlist(EndGame);
         
         lanes[0].Unlock();
         lanes[1].Unlock();
+    }
+
+    private void EndGame(GameObject obj)
+    {
+        enemyManager.Stop();
     }
 
     private void UnlockSecondLanes()

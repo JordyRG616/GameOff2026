@@ -5,8 +5,6 @@ public class HackerChicken : Chicken
     [Space]
     [SerializeField] private float freezeDuration;
     
-    private EnemyManager enemyManager;
-
 
     protected override void Start()
     {

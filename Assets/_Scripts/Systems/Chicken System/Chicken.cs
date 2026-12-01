@@ -14,6 +14,8 @@ public class Chicken : SerializedMonoBehaviour
     [Space]
     [SerializeField] private ParticleSystem mainWeapon;
     [SerializeField] private ParticleSystem shiftWeapon;
+    [Space]
+    [SerializeField] private Animator animator;
     [SerializeField] private HealthModule healthModule;
     [SerializeField] private SpriteRenderer spriteRenderer;
     [SerializeField] private AudioPlayer audioPlayer;
@@ -22,7 +24,7 @@ public class Chicken : SerializedMonoBehaviour
     [SerializeField] private EggDrop eggDrop;
     [SerializeField] private List<ConsumableDrop> consumableDrops;
 
-    private EnemyManager enemyManager;
+    protected EnemyManager enemyManager;
     private UIManager uiManager;
     
     private float cooldownTimer;
@@ -35,7 +37,7 @@ public class Chicken : SerializedMonoBehaviour
     private bool _shooting = false;
     private bool _dropping = false;
 
-    
+
     public HealthModule HealthModule => healthModule;
     public ChickenParameters Parameters => parameters;
     
@@ -64,10 +66,16 @@ public class Chicken : SerializedMonoBehaviour
     {
         uiManager = FractaManager.GetManager<UIManager>();
         enemyManager = FractaManager.GetManager<EnemyManager>();
+        enemyManager.OnGameOver.Enlist(Stop);
         
         healthModule.Initialize(parameters.maxHealth);
         healthModule.OnDeath.Enlist(Deactivate);
         healthModule.OnDamageTaken.Enlist(DoDamageFeedback);
+    }
+
+    private void Stop(bool obj)
+    {
+        Shooting = false;
     }
 
     private void DoDamageFeedback(HealthStatus status)
@@ -124,7 +132,7 @@ public class Chicken : SerializedMonoBehaviour
 
         if (cooldownTimer >= parameters.cooldown)
         {
-            Fire();
+            animator.SetTrigger("Fire");
             cooldownTimer = 0;
         }
     }
@@ -165,7 +173,7 @@ public class Chicken : SerializedMonoBehaviour
         egg.transform.position = rdmPos + transform.position;
     }
 
-    protected virtual void Fire()
+    public virtual void Fire()
     {
         mainWeapon.Play();
         audioPlayer?.Play();
@@ -190,6 +198,12 @@ public class Chicken : SerializedMonoBehaviour
     {
         healthModule.Health -= damage;
     }
+
+    public void OnParticleOver()
+    {
+        animator.SetTrigger("Stop");
+    }
+    
 }
 
 [Serializable]
