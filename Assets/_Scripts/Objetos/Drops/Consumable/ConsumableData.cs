@@ -5,6 +5,7 @@ using UnityEngine;
 public class ConsumableData : ScriptableObject
 {
     public Sprite icon;
+    [TextArea] public string tip;
     public ConsumableType consumableType;
     public ConsumableTarget target;
     public int cost;

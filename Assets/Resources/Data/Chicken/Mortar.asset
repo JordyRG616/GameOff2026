@@ -14,6 +14,15 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ChickenData
   portrait: {fileID: -7698418939096714941, guid: 7ed2ab2069e702040bc6d93a0b94f709, type: 3}
   prefab: {fileID: 6980204051566865168, guid: 291f744f4a98b724c950ff04ee603c73, type: 3}
-  baseDescription: 
-  shiftDescription: 
-  resourceDescription: 
+  baseDescription: '<i><size=80%>Attack</i></size>
+
+    6 seconds: Throws a egg bomb
+    that deals medium damage to enemies around.'
+  shiftDescription: '<i><size=80%>Shift action</i></size>
+
+    Throws 4 egg bombs
+    at once. They may fall on lower lanes.'
+  resourceDescription: '<i><size=80%>Consumable</i></size>
+
+    Use anywhere: Throws
+    a egg bomb that deals heavy damage to enemies in range.'

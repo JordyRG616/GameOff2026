@@ -16,8 +16,10 @@ public class Enemy : MonoBehaviour
     [SerializeField] private float speed = 1f;
     [SerializeField] private float damage = 5f;
     [SerializeField] private float hitCooldown = 2f;
+    [SerializeField] private int healthIncrease;
 
     private BoardManager boardManager;
+    private EnemyManager enemyManager;
     
     private float hitTimer;
     private float floatTimer;
@@ -36,6 +38,13 @@ public class Enemy : MonoBehaviour
         healthModule.OnDeath.Enlist(ClearTarget);
         healthModule.OnDeath.Enlist(UndoTrapperLock);
 
+        enemyManager = FractaManager.GetManager<EnemyManager>();
+        enemyManager.OnWaveEnded.Enlist(RaiseHealth);
+    }
+
+    private void RaiseHealth()
+    {
+        healthModule.ChangeMaxHealth(healthIncrease);
     }
 
     private void OnEnable()

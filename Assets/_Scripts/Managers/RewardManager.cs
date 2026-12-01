@@ -72,8 +72,11 @@ public class RewardManager : FractaManager
     public void FinishChickenReward()
     {
         OnSelectionFinished.Fire();
+        
         chickenBoxes.ForEach(box => box.SetSelected(false));
         selectedChicken = null;
+        button.alpha = 0.5f;
+        button.blocksRaycasts = false;
     }
 
     public void DropRewards(List<DropBase> currentWaveRewards)

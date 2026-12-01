@@ -24617,6 +24617,10 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 1582218667162442706, guid: c9f3020978294bc468c442ed986080c5, type: 3}
+      propertyPath: hitCooldown
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1582218667162442706, guid: c9f3020978294bc468c442ed986080c5, type: 3}
       propertyPath: floatDuration
       value: 1.45
       objectReference: {fileID: 0}
@@ -24624,6 +24628,10 @@ PrefabInstance:
       propertyPath: damageFeedback
       value: 
       objectReference: {fileID: 5383048883131162150}
+    - target: {fileID: 1582218667162442706, guid: c9f3020978294bc468c442ed986080c5, type: 3}
+      propertyPath: healthIncrease
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 3810424517544571272, guid: c9f3020978294bc468c442ed986080c5, type: 3}
       propertyPath: m_Name
       value: Floating Enemy

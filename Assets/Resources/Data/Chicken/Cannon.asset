@@ -14,6 +14,15 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ChickenData
   portrait: {fileID: -2030781866515439519, guid: 8ce15b93b4567994eb56c5c2a74da839, type: 3}
   prefab: {fileID: 707499351841477317, guid: 834b811ff360c204ebd981e6895d6f6a, type: 3}
-  baseDescription: 
-  shiftDescription: 
-  resourceDescription: 
+  baseDescription: '<i><size=80%>Attack</i></size>
+
+    8 seconds: Shoots a cannonball
+    straightforward that deals heavy damage.'
+  shiftDescription: '<i><size=80%>Shift action</i></size>
+
+    Fires 3 cannonballs
+    in a spray pattern.'
+  resourceDescription: '<i><size=80%>Consumable</i></size>
+
+    Any chicken: Double
+    it''s damage for 3 seconds.'

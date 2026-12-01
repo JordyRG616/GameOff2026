@@ -19775,6 +19775,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: -3943744999807852991, guid: c9f3020978294bc468c442ed986080c5, type: 3}
+      propertyPath: maxHealth
+      value: 20
+      objectReference: {fileID: 0}
+    - target: {fileID: 1582218667162442706, guid: c9f3020978294bc468c442ed986080c5, type: 3}
+      propertyPath: damage
+      value: 20
+      objectReference: {fileID: 0}
     - target: {fileID: 1582218667162442706, guid: c9f3020978294bc468c442ed986080c5, type: 3}
       propertyPath: trapper
       value: 1
@@ -19783,6 +19791,10 @@ PrefabInstance:
       propertyPath: damageFeedback
       value: 
       objectReference: {fileID: 347009058176509654}
+    - target: {fileID: 1582218667162442706, guid: c9f3020978294bc468c442ed986080c5, type: 3}
+      propertyPath: healthIncrease
+      value: 15
+      objectReference: {fileID: 0}
     - target: {fileID: 3810424517544571272, guid: c9f3020978294bc468c442ed986080c5, type: 3}
       propertyPath: m_Name
       value: Trapper Enemy

@@ -5048,7 +5048,7 @@ MonoBehaviour:
     maxHealth: 100
     regen: 0
     damage: 0.2
-    cooldown: 5
+    cooldown: 7
     shiftDuration: 0
     burnDuration: 0
   mainWeapon: {fileID: 6926910768000029481}
@@ -10085,7 +10085,7 @@ ParticleSystem:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4411070254571986721}
   serializedVersion: 8
-  lengthInSec: 5.2
+  lengthInSec: 3
   simulationSpeed: 1
   stopAction: 3
   cullingMode: 0
@@ -10094,7 +10094,7 @@ ParticleSystem:
   emitterVelocityMode: 1
   looping: 0
   prewarm: 0
-  playOnAwake: 1
+  playOnAwake: 0
   useUnscaledTime: 0
   autoRandomSeed: 1
   startDelay:
@@ -19895,7 +19895,7 @@ ParticleSystem:
   ringBufferMode: 0
   ringBufferLoopRange: {x: 0, y: 1}
   emitterVelocityMode: 1
-  looping: 1
+  looping: 0
   prewarm: 0
   playOnAwake: 0
   useUnscaledTime: 0

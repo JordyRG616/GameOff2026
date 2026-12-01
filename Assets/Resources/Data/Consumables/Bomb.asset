@@ -13,6 +13,9 @@ MonoBehaviour:
   m_Name: Bomb
   m_EditorClassIdentifier: Assembly-CSharp::ConsumableData
   icon: {fileID: 7428276439623605226, guid: 1c53c225163866e41851a7d06766825a, type: 3}
+  tip: 'Left click on anywhere to throw.
+
+    Right click anywhere to cancel.'
   consumableType: 4
   target: 0
   cost: 7

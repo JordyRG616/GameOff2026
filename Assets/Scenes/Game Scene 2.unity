@@ -2756,6 +2756,8 @@ MonoBehaviour:
   cardModel: {fileID: 3917155289750930293, guid: 1198f84ae4fcd3d40a5426cf87f94cdf, type: 3}
   nextWaveButton: {fileID: 1325745284}
   waveProgress: {fileID: 237153565}
+  consumableTip: {fileID: 1774335267}
+  round: {fileID: 1982796742}
   wonScreen: {fileID: 1469970501}
   lostScreen: {fileID: 1133622719}
 --- !u!1 &237153563
@@ -2886,6 +2888,7 @@ MonoBehaviour:
   backSlot: {fileID: 1820448905}
   shiftCooldown: 5
   cooldownBar: {fileID: 1704649910}
+  lockedOverlay: {fileID: 64995088}
   overlay: {fileID: 1875056076}
   audioPlayer: {fileID: 239311224}
 --- !u!82 &239311223
@@ -3579,6 +3582,7 @@ MonoBehaviour:
   backSlot: {fileID: 1977571778}
   shiftCooldown: 5
   cooldownBar: {fileID: 1149649333}
+  lockedOverlay: {fileID: 1353293834}
   overlay: {fileID: 403573380}
   audioPlayer: {fileID: 285029452}
 --- !u!114 &285029452
@@ -13893,6 +13897,7 @@ MonoBehaviour:
   backSlot: {fileID: 1701480349}
   shiftCooldown: 5
   cooldownBar: {fileID: 731244227}
+  lockedOverlay: {fileID: 2046149741}
   overlay: {fileID: 838164357}
   audioPlayer: {fileID: 354941207}
 --- !u!114 &354941207
@@ -30695,7 +30700,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &533322228
 RectTransform:
   m_ObjectHideFlags: 0
@@ -32314,6 +32319,7 @@ MonoBehaviour:
   backSlot: {fileID: 898634170}
   shiftCooldown: 5
   cooldownBar: {fileID: 1980478596}
+  lockedOverlay: {fileID: 1306507036}
   overlay: {fileID: 175404873}
   audioPlayer: {fileID: 620376863}
 --- !u!114 &620376863
@@ -46393,6 +46399,18 @@ MonoBehaviour:
             m_StringArgument: 
             m_BoolArgument: 1
           m_CallState: 2
+        - m_Target: {fileID: 228400203}
+          m_TargetAssemblyTypeName: UIManager, Assembly-CSharp
+          m_MethodName: ShowButton
+          m_Mode: 1
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 1
+          m_CallState: 2
 --- !u!1 &970659006
 GameObject:
   m_ObjectHideFlags: 0
@@ -59021,6 +59039,7 @@ MonoBehaviour:
   backSlot: {fileID: 50239579}
   shiftCooldown: 5
   cooldownBar: {fileID: 2065395119}
+  lockedOverlay: {fileID: 533322227}
   overlay: {fileID: 193641555}
   audioPlayer: {fileID: 1176608535}
 --- !u!4 &1176608534
@@ -60457,7 +60476,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &1306507037
 RectTransform:
   m_ObjectHideFlags: 0
@@ -60609,7 +60628,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &1325745285
 RectTransform:
   m_ObjectHideFlags: 0
@@ -85516,7 +85535,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!114 &1728578717
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -85578,7 +85597,7 @@ Canvas:
   m_AdditionalShaderChannelsFlag: 25
   m_UpdateRectTransformForStandalone: 0
   m_SortingLayerID: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 13
   m_TargetDisplay: 0
 --- !u!224 &1728578720
 RectTransform:
@@ -86251,7 +86270,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Command text '
+  m_text: 
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 0774d089950871e45887ff685e22749d, type: 2}
   m_sharedMaterial: {fileID: 5076207297189247196, guid: 0774d089950871e45887ff685e22749d, type: 2}
@@ -89132,8 +89151,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 41.6
-  m_fontSizeBase: 41.6
+  m_fontSize: 30
+  m_fontSizeBase: 30
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -90299,7 +90318,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &2046149742
 RectTransform:
   m_ObjectHideFlags: 0
@@ -91207,6 +91226,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1435095670}
     m_Modifications:
+    - target: {fileID: 1175474601877862375, guid: fa410a9faac221b44bfaa4489b62bfc8, type: 3}
+      propertyPath: m_fontSizeBase
+      value: 18
+      objectReference: {fileID: 0}
     - target: {fileID: 1736355453507337155, guid: fa410a9faac221b44bfaa4489b62bfc8, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
@@ -91238,10 +91261,18 @@ PrefabInstance:
     - target: {fileID: 3652505920628865757, guid: fa410a9faac221b44bfaa4489b62bfc8, type: 3}
       propertyPath: m_AnchoredPosition.y
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3725065886149945527, guid: fa410a9faac221b44bfaa4489b62bfc8, type: 3}
+      propertyPath: m_fontSizeBase
+      value: 18
       objectReference: {fileID: 0}
     - target: {fileID: 4713136651288091051, guid: fa410a9faac221b44bfaa4489b62bfc8, type: 3}
       propertyPath: m_Name
       value: Chicken Box
+      objectReference: {fileID: 0}
+    - target: {fileID: 5779494928719048339, guid: fa410a9faac221b44bfaa4489b62bfc8, type: 3}
+      propertyPath: m_fontSizeBase
+      value: 18
       objectReference: {fileID: 0}
     - target: {fileID: 7024043289463553640, guid: fa410a9faac221b44bfaa4489b62bfc8, type: 3}
       propertyPath: m_Pivot.x
